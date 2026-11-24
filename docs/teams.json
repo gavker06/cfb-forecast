@@ -1,0 +1,830 @@
+{
+ "Air Force": {
+  "color": "#003594",
+  "alt": "#ffffff",
+  "abbr": "AF",
+  "conference": "Mountain West"
+ },
+ "Akron": {
+  "color": "#041e42",
+  "alt": "#a89968",
+  "abbr": "AKR",
+  "conference": "Mid-American"
+ },
+ "Alabama": {
+  "color": "#9e1b32",
+  "alt": "#ffffff",
+  "abbr": "ALA",
+  "conference": "SEC"
+ },
+ "App State": {
+  "color": "#000000",
+  "alt": "#ffcd00",
+  "abbr": "APP",
+  "conference": "Sun Belt"
+ },
+ "Arizona": {
+  "color": "#cc0033",
+  "alt": "#003366",
+  "abbr": "ARIZ",
+  "conference": "Big 12"
+ },
+ "Arizona State": {
+  "color": "#ffc627",
+  "alt": "#8c1d40",
+  "abbr": "ASU",
+  "conference": "Big 12"
+ },
+ "Arkansas": {
+  "color": "#a32136",
+  "alt": "#ffffff",
+  "abbr": "ARK",
+  "conference": "SEC"
+ },
+ "Arkansas State": {
+  "color": "#cc092f",
+  "alt": "#000000",
+  "abbr": "ARST",
+  "conference": "Sun Belt"
+ },
+ "Army": {
+  "color": "#000000",
+  "alt": "#d3bc8d",
+  "abbr": "ARMY",
+  "conference": "American Athletic"
+ },
+ "Auburn": {
+  "color": "#0c2340",
+  "alt": "#f26522",
+  "abbr": "AUB",
+  "conference": "SEC"
+ },
+ "Ball State": {
+  "color": "#ba0c2f",
+  "alt": "#ffffff",
+  "abbr": "BALL",
+  "conference": "Mid-American"
+ },
+ "Baylor": {
+  "color": "#154734",
+  "alt": "#ffb81c",
+  "abbr": "BAY",
+  "conference": "Big 12"
+ },
+ "Boise State": {
+  "color": "#0033a0",
+  "alt": "#d64309",
+  "abbr": "BOIS",
+  "conference": "Pac-12"
+ },
+ "Boston College": {
+  "color": "#8c2232",
+  "alt": "#dbcca6",
+  "abbr": "BC",
+  "conference": "ACC"
+ },
+ "Bowling Green": {
+  "color": "#fd5000",
+  "alt": "#4f2c1d",
+  "abbr": "BGSU",
+  "conference": "Mid-American"
+ },
+ "Buffalo": {
+  "color": "#005bbb",
+  "alt": "#ffffff",
+  "abbr": "BUF",
+  "conference": "Mid-American"
+ },
+ "BYU": {
+  "color": "#003da5",
+  "alt": "#002e5d",
+  "abbr": "BYU",
+  "conference": "Big 12"
+ },
+ "California": {
+  "color": "#041e42",
+  "alt": "#ffc72c",
+  "abbr": "CAL",
+  "conference": "ACC"
+ },
+ "Central Michigan": {
+  "color": "#6a0032",
+  "alt": "#ffc82e",
+  "abbr": "CMU",
+  "conference": "Mid-American"
+ },
+ "Charlotte": {
+  "color": "#005035",
+  "alt": "#a49665",
+  "abbr": "CLT",
+  "conference": "American Athletic"
+ },
+ "Cincinnati": {
+  "color": "#000000",
+  "alt": "#e00122",
+  "abbr": "CIN",
+  "conference": "Big 12"
+ },
+ "Clemson": {
+  "color": "#f56600",
+  "alt": "#522d80",
+  "abbr": "CLEM",
+  "conference": "ACC"
+ },
+ "Coastal Carolina": {
+  "color": "#006f71",
+  "alt": "#a27752",
+  "abbr": "CCU",
+  "conference": "Sun Belt"
+ },
+ "Colorado": {
+  "color": "#cfb87c",
+  "alt": "#000000",
+  "abbr": "COLO",
+  "conference": "Big 12"
+ },
+ "Colorado State": {
+  "color": "#1e4d2b",
+  "alt": "#c8c372",
+  "abbr": "CSU",
+  "conference": "Pac-12"
+ },
+ "Delaware": {
+  "color": "#00539f",
+  "alt": "#ffd200",
+  "abbr": "DEL",
+  "conference": "Conference USA"
+ },
+ "Duke": {
+  "color": "#00539b",
+  "alt": "#ffffff",
+  "abbr": "DUKE",
+  "conference": "ACC"
+ },
+ "East Carolina": {
+  "color": "#592a8a",
+  "alt": "#fdc82f",
+  "abbr": "ECU",
+  "conference": "American Athletic"
+ },
+ "Eastern Michigan": {
+  "color": "#046a38",
+  "alt": "#ffffff",
+  "abbr": "EMU",
+  "conference": "Mid-American"
+ },
+ "Florida": {
+  "color": "#0021a5",
+  "alt": "#fa4616",
+  "abbr": "FLA",
+  "conference": "SEC"
+ },
+ "Florida Atlantic": {
+  "color": "#003366",
+  "alt": "#cc0000",
+  "abbr": "FAU",
+  "conference": "American Athletic"
+ },
+ "Florida International": {
+  "color": "#091f3f",
+  "alt": "#c3993f",
+  "abbr": "FIU",
+  "conference": "Conference USA"
+ },
+ "Florida State": {
+  "color": "#782f40",
+  "alt": "#ceb888",
+  "abbr": "FSU",
+  "conference": "ACC"
+ },
+ "Fresno State": {
+  "color": "#c41230",
+  "alt": "#13284c",
+  "abbr": "FRES",
+  "conference": "Pac-12"
+ },
+ "Georgia": {
+  "color": "#ba0c2f",
+  "alt": "#2c2a29",
+  "abbr": "UGA",
+  "conference": "SEC"
+ },
+ "Georgia Southern": {
+  "color": "#041e42",
+  "alt": "#ffffff",
+  "abbr": "GASO",
+  "conference": "Sun Belt"
+ },
+ "Georgia State": {
+  "color": "#0039a6",
+  "alt": "#ffffff",
+  "abbr": "GAST",
+  "conference": "Sun Belt"
+ },
+ "Georgia Tech": {
+  "color": "#b3a369",
+  "alt": "#ffffff",
+  "abbr": "GT",
+  "conference": "ACC"
+ },
+ "Hawai'i": {
+  "color": "#024731",
+  "alt": "#000000",
+  "abbr": "HAW",
+  "conference": "Mountain West"
+ },
+ "Houston": {
+  "color": "#c8102e",
+  "alt": "#ffffff",
+  "abbr": "HOU",
+  "conference": "Big 12"
+ },
+ "Illinois": {
+  "color": "#ff5f05",
+  "alt": "#13294b",
+  "abbr": "ILL",
+  "conference": "Big Ten"
+ },
+ "Indiana": {
+  "color": "#990000",
+  "alt": "#ffffff",
+  "abbr": "IU",
+  "conference": "Big Ten"
+ },
+ "Iowa": {
+  "color": "#000000",
+  "alt": "#ffcd00",
+  "abbr": "IOWA",
+  "conference": "Big Ten"
+ },
+ "Iowa State": {
+  "color": "#c8102e",
+  "alt": "#f1be48",
+  "abbr": "ISU",
+  "conference": "Big 12"
+ },
+ "Jacksonville State": {
+  "color": "#cc0000",
+  "alt": "#000000",
+  "abbr": "JXST",
+  "conference": "Conference USA"
+ },
+ "James Madison": {
+  "color": "#450084",
+  "alt": "#cbb677",
+  "abbr": "JMU",
+  "conference": "Sun Belt"
+ },
+ "Kansas": {
+  "color": "#0051ba",
+  "alt": "#e8000d",
+  "abbr": "KU",
+  "conference": "Big 12"
+ },
+ "Kansas State": {
+  "color": "#512888",
+  "alt": "#ffffff",
+  "abbr": "KSU",
+  "conference": "Big 12"
+ },
+ "Kennesaw State": {
+  "color": "#fdbb30",
+  "alt": "#0b1315",
+  "abbr": "KENN",
+  "conference": "Conference USA"
+ },
+ "Kent State": {
+  "color": "#002664",
+  "alt": "#eaab00",
+  "abbr": "KENT",
+  "conference": "Mid-American"
+ },
+ "Kentucky": {
+  "color": "#0033a0",
+  "alt": "#ffffff",
+  "abbr": "UK",
+  "conference": "SEC"
+ },
+ "Liberty": {
+  "color": "#0a254e",
+  "alt": "#b72025",
+  "abbr": "LIB",
+  "conference": "Conference USA"
+ },
+ "Louisiana": {
+  "color": "#ce181e",
+  "alt": "#000000",
+  "abbr": "UL",
+  "conference": "Sun Belt"
+ },
+ "Louisiana Tech": {
+  "color": "#003087",
+  "alt": "#cb333b",
+  "abbr": "LT",
+  "conference": "Sun Belt"
+ },
+ "Louisville": {
+  "color": "#c9001f",
+  "alt": "#000000",
+  "abbr": "LOU",
+  "conference": "ACC"
+ },
+ "LSU": {
+  "color": "#461d7c",
+  "alt": "#fdd023",
+  "abbr": "LSU",
+  "conference": "SEC"
+ },
+ "Marshall": {
+  "color": "#00b140",
+  "alt": "#000000",
+  "abbr": "MRSH",
+  "conference": "Sun Belt"
+ },
+ "Maryland": {
+  "color": "#ce1126",
+  "alt": "#ffffff",
+  "abbr": "MD",
+  "conference": "Big Ten"
+ },
+ "Massachusetts": {
+  "color": "#881c1c",
+  "alt": "#ffffff",
+  "abbr": "MASS",
+  "conference": "Mid-American"
+ },
+ "Memphis": {
+  "color": "#00498f",
+  "alt": "#9c9ea1",
+  "abbr": "MEM",
+  "conference": "American Athletic"
+ },
+ "Miami": {
+  "color": "#f47321",
+  "alt": "#005030",
+  "abbr": "MIA",
+  "conference": "ACC"
+ },
+ "Miami (OH)": {
+  "color": "#c41230",
+  "alt": "#ffffff",
+  "abbr": "M-OH",
+  "conference": "Mid-American"
+ },
+ "Michigan": {
+  "color": "#00274c",
+  "alt": "#ffcb05",
+  "abbr": "MICH",
+  "conference": "Big Ten"
+ },
+ "Michigan State": {
+  "color": "#173f35",
+  "alt": "#ffffff",
+  "abbr": "MSU",
+  "conference": "Big Ten"
+ },
+ "Middle Tennessee": {
+  "color": "#036eb7",
+  "alt": "#ffffff",
+  "abbr": "MTSU",
+  "conference": "Conference USA"
+ },
+ "Minnesota": {
+  "color": "#7a0019",
+  "alt": "#ffcc33",
+  "abbr": "MINN",
+  "conference": "Big Ten"
+ },
+ "Mississippi State": {
+  "color": "#5d1725",
+  "alt": "#c1c6c8",
+  "abbr": "MSST",
+  "conference": "SEC"
+ },
+ "Missouri": {
+  "color": "#f1b82d",
+  "alt": "#000000",
+  "abbr": "MIZ",
+  "conference": "SEC"
+ },
+ "Missouri State": {
+  "color": "#5e0009",
+  "alt": "#ffffff",
+  "abbr": "MOST",
+  "conference": "Conference USA"
+ },
+ "Navy": {
+  "color": "#00225b",
+  "alt": "#b5a67c",
+  "abbr": "NAVY",
+  "conference": "American Athletic"
+ },
+ "NC State": {
+  "color": "#cc0000",
+  "alt": "#ffffff",
+  "abbr": "NCSU",
+  "conference": "ACC"
+ },
+ "Nebraska": {
+  "color": "#d00000",
+  "alt": "#ffffff",
+  "abbr": "NEB",
+  "conference": "Big Ten"
+ },
+ "Nevada": {
+  "color": "#041e42",
+  "alt": "#8a8d8f",
+  "abbr": "NEV",
+  "conference": "Mountain West"
+ },
+ "New Mexico": {
+  "color": "#ba0c2f",
+  "alt": "#a7a8aa",
+  "abbr": "UNM",
+  "conference": "Mountain West"
+ },
+ "New Mexico State": {
+  "color": "#8c0b42",
+  "alt": "#ffffff",
+  "abbr": "NMSU",
+  "conference": "Conference USA"
+ },
+ "North Carolina": {
+  "color": "#7bafd4",
+  "alt": "#13294b",
+  "abbr": "UNC",
+  "conference": "ACC"
+ },
+ "North Dakota State": {
+  "color": "#00583d",
+  "alt": "#ffc425",
+  "abbr": "NDSU",
+  "conference": "Mountain West"
+ },
+ "Northern Illinois": {
+  "color": "#c8102e",
+  "alt": "#000000",
+  "abbr": "NIU",
+  "conference": "Mountain West"
+ },
+ "North Texas": {
+  "color": "#00853e",
+  "alt": "#ffffff",
+  "abbr": "UNT",
+  "conference": "American Athletic"
+ },
+ "Northwestern": {
+  "color": "#582c83",
+  "alt": "#ffffff",
+  "abbr": "NU",
+  "conference": "Big Ten"
+ },
+ "Notre Dame": {
+  "color": "#0c2340",
+  "alt": "#c99700",
+  "abbr": "ND",
+  "conference": "FBS Independents"
+ },
+ "Ohio": {
+  "color": "#024230",
+  "alt": "#ffffff",
+  "abbr": "OHIO",
+  "conference": "Mid-American"
+ },
+ "Ohio State": {
+  "color": "#ba0c2f",
+  "alt": "#a7b1b7",
+  "abbr": "OSU",
+  "conference": "Big Ten"
+ },
+ "Oklahoma": {
+  "color": "#841617",
+  "alt": "#ffffff",
+  "abbr": "OU",
+  "conference": "SEC"
+ },
+ "Oklahoma State": {
+  "color": "#fe5c00",
+  "alt": "#000000",
+  "abbr": "OKST",
+  "conference": "Big 12"
+ },
+ "Old Dominion": {
+  "color": "#043657",
+  "alt": "#98c5ea",
+  "abbr": "ODU",
+  "conference": "Sun Belt"
+ },
+ "Ole Miss": {
+  "color": "#13294b",
+  "alt": "#cf142b",
+  "abbr": "MISS",
+  "conference": "SEC"
+ },
+ "Oregon": {
+  "color": "#007030",
+  "alt": "#fee11a",
+  "abbr": "ORE",
+  "conference": "Big Ten"
+ },
+ "Oregon State": {
+  "color": "#dc4405",
+  "alt": "#000000",
+  "abbr": "ORST",
+  "conference": "Pac-12"
+ },
+ "Penn State": {
+  "color": "#001e44",
+  "alt": "#ffffff",
+  "abbr": "PSU",
+  "conference": "Big Ten"
+ },
+ "Pittsburgh": {
+  "color": "#003594",
+  "alt": "#ffb81c",
+  "abbr": "PITT",
+  "conference": "ACC"
+ },
+ "Purdue": {
+  "color": "#ceb888",
+  "alt": "#000000",
+  "abbr": "PUR",
+  "conference": "Big Ten"
+ },
+ "Rice": {
+  "color": "#00205b",
+  "alt": "#c1c6c8",
+  "abbr": "RICE",
+  "conference": "American Athletic"
+ },
+ "Rutgers": {
+  "color": "#ce0e2d",
+  "alt": "#ffffff",
+  "abbr": "RUTG",
+  "conference": "Big Ten"
+ },
+ "Sacramento State": {
+  "color": "#00573c",
+  "alt": "#cdb97d",
+  "abbr": "SAC",
+  "conference": "Mid-American"
+ },
+ "Sam Houston": {
+  "color": "#f56423",
+  "alt": "#ffffff",
+  "abbr": "SHSU",
+  "conference": "Conference USA"
+ },
+ "San Diego State": {
+  "color": "#a6192e",
+  "alt": "#000000",
+  "abbr": "SDSU",
+  "conference": "Pac-12"
+ },
+ "San Jos\u00e9 State": {
+  "color": "#0055a2",
+  "alt": "#e5a823",
+  "abbr": "SJSU",
+  "conference": "Mountain West"
+ },
+ "SMU": {
+  "color": "#d70000",
+  "alt": "#0033a1",
+  "abbr": "SMU",
+  "conference": "ACC"
+ },
+ "South Alabama": {
+  "color": "#00205b",
+  "alt": "#bf0d3e",
+  "abbr": "USA",
+  "conference": "Sun Belt"
+ },
+ "South Carolina": {
+  "color": "#73000a",
+  "alt": "#000000",
+  "abbr": "SC",
+  "conference": "SEC"
+ },
+ "Southern Miss": {
+  "color": "#ffc72c",
+  "alt": "#231f20",
+  "abbr": "USM",
+  "conference": "Sun Belt"
+ },
+ "South Florida": {
+  "color": "#006747",
+  "alt": "#cfc493",
+  "abbr": "USF",
+  "conference": "American Athletic"
+ },
+ "Stanford": {
+  "color": "#8c1515",
+  "alt": "#ffffff",
+  "abbr": "STAN",
+  "conference": "ACC"
+ },
+ "Syracuse": {
+  "color": "#f76900",
+  "alt": "#000e54",
+  "abbr": "SYR",
+  "conference": "ACC"
+ },
+ "TCU": {
+  "color": "#4d1979",
+  "alt": "#ffffff",
+  "abbr": "TCU",
+  "conference": "Big 12"
+ },
+ "Temple": {
+  "color": "#a41e35",
+  "alt": "#ffffff",
+  "abbr": "TEM",
+  "conference": "American Athletic"
+ },
+ "Tennessee": {
+  "color": "#ff8200",
+  "alt": "#ffffff",
+  "abbr": "TENN",
+  "conference": "SEC"
+ },
+ "Texas": {
+  "color": "#bf5700",
+  "alt": "#ffffff",
+  "abbr": "TEX",
+  "conference": "SEC"
+ },
+ "Texas A&M": {
+  "color": "#500000",
+  "alt": "#ffffff",
+  "abbr": "TA&M",
+  "conference": "SEC"
+ },
+ "Texas State": {
+  "color": "#501214",
+  "alt": "#6a5638",
+  "abbr": "TXST",
+  "conference": "Pac-12"
+ },
+ "Texas Tech": {
+  "color": "#c30020",
+  "alt": "#000000",
+  "abbr": "TTU",
+  "conference": "Big 12"
+ },
+ "Toledo": {
+  "color": "#0b2240",
+  "alt": "#ffcd00",
+  "abbr": "TOL",
+  "conference": "Mid-American"
+ },
+ "Troy": {
+  "color": "#862633",
+  "alt": "#b1b1b1",
+  "abbr": "TROY",
+  "conference": "Sun Belt"
+ },
+ "Tulane": {
+  "color": "#006747",
+  "alt": "#418fde",
+  "abbr": "TULN",
+  "conference": "American Athletic"
+ },
+ "Tulsa": {
+  "color": "#003595",
+  "alt": "#d0b787",
+  "abbr": "TLSA",
+  "conference": "American Athletic"
+ },
+ "UAB": {
+  "color": "#1a5632",
+  "alt": "#fdb913",
+  "abbr": "UAB",
+  "conference": "American Athletic"
+ },
+ "UCF": {
+  "color": "#000000",
+  "alt": "#b4a169",
+  "abbr": "UCF",
+  "conference": "Big 12"
+ },
+ "UCLA": {
+  "color": "#2774ae",
+  "alt": "#f2a900",
+  "abbr": "UCLA",
+  "conference": "Big Ten"
+ },
+ "UConn": {
+  "color": "#000e2f",
+  "alt": "#ffffff",
+  "abbr": "CONN",
+  "conference": "FBS Independents"
+ },
+ "UL Monroe": {
+  "color": "#840029",
+  "alt": "#fdb913",
+  "abbr": "ULM",
+  "conference": "Sun Belt"
+ },
+ "UNLV": {
+  "color": "#cf0a2c",
+  "alt": "#cac8c8",
+  "abbr": "UNLV",
+  "conference": "Mountain West"
+ },
+ "USC": {
+  "color": "#990000",
+  "alt": "#ffcc00",
+  "abbr": "USC",
+  "conference": "Big Ten"
+ },
+ "Utah": {
+  "color": "#be0000",
+  "alt": "#ffffff",
+  "abbr": "UTAH",
+  "conference": "Big 12"
+ },
+ "Utah State": {
+  "color": "#0f2439",
+  "alt": "#ffffff",
+  "abbr": "USU",
+  "conference": "Pac-12"
+ },
+ "UTEP": {
+  "color": "#ff8200",
+  "alt": "#041e42",
+  "abbr": "UTEP",
+  "conference": "Mountain West"
+ },
+ "UTSA": {
+  "color": "#0c2340",
+  "alt": "#f15a22",
+  "abbr": "UTSA",
+  "conference": "American Athletic"
+ },
+ "Vanderbilt": {
+  "color": "#000000",
+  "alt": "#cfae70",
+  "abbr": "VAN",
+  "conference": "SEC"
+ },
+ "Virginia": {
+  "color": "#232d4b",
+  "alt": "#f84c1e",
+  "abbr": "UVA",
+  "conference": "ACC"
+ },
+ "Virginia Tech": {
+  "color": "#861f41",
+  "alt": "#e87722",
+  "abbr": "VT",
+  "conference": "ACC"
+ },
+ "Wake Forest": {
+  "color": "#ceb888",
+  "alt": "#2c2a29",
+  "abbr": "WAKE",
+  "conference": "ACC"
+ },
+ "Washington": {
+  "color": "#33006f",
+  "alt": "#e8d3a2",
+  "abbr": "WASH",
+  "conference": "Big Ten"
+ },
+ "Washington State": {
+  "color": "#a60f2d",
+  "alt": "#4d4d4d",
+  "abbr": "WSU",
+  "conference": "Pac-12"
+ },
+ "Western Kentucky": {
+  "color": "#c60c30",
+  "alt": "#ffffff",
+  "abbr": "WKU",
+  "conference": "Conference USA"
+ },
+ "Western Michigan": {
+  "color": "#532e1f",
+  "alt": "#f1c500",
+  "abbr": "WMU",
+  "conference": "Mid-American"
+ },
+ "West Virginia": {
+  "color": "#eaaa00",
+  "alt": "#002855",
+  "abbr": "WVU",
+  "conference": "Big 12"
+ },
+ "Wisconsin": {
+  "color": "#a00000",
+  "alt": "#ffffff",
+  "abbr": "WIS",
+  "conference": "Big Ten"
+ },
+ "Wyoming": {
+  "color": "#492f24",
+  "alt": "#ffc425",
+  "abbr": "WYO",
+  "conference": "Mountain West"
+ }
+}
