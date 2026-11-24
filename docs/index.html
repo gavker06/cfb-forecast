@@ -43,12 +43,23 @@ main{max-width:1000px;margin:0 auto;padding:16px 20px 60px}
 .helmet{flex:none;display:block}
 .helmet.flip{transform:scaleX(-1)}
 .helmet.big{width:60px;height:43px}
+.helmet.sm{width:28px;height:20px}
+.tm{display:flex;align-items:center;gap:8px;white-space:nowrap}
+.rounds{display:grid;grid-template-columns:repeat(4,minmax(210px,1fr));gap:14px;overflow-x:auto;padding-bottom:6px}
+.round h4{margin:0 0 8px;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.mgame{border:1px solid var(--line);border-radius:10px;padding:6px 8px;margin-bottom:10px;background:var(--bg)}
+.mt{display:flex;align-items:center;gap:6px;padding:3px 0;font-size:13px;color:var(--muted)}
+.mt.w{color:var(--ink);font-weight:600}
+.mt span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mt b{font-variant-numeric:tabular-nums;font-weight:600}
+.mgame small{display:block;font-size:11px;color:var(--muted);margin-top:2px}
+details{margin-top:12px;font-size:13px;color:var(--muted)}details summary{cursor:pointer}
 .bar{height:8px;border-radius:4px;background:var(--away);overflow:hidden;margin:12px 0 6px;display:flex}
 .bar i{display:block;background:var(--home)}
 .nums{display:flex;justify-content:space-between;font-size:12px;color:var(--muted)}
 .row3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
 .stat{background:var(--bg);border-radius:8px;padding:6px 8px;min-width:0}
-.stat b{display:block;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.stat span{font-size:11px;color:var(--muted)}
+.stat b{display:block;font-size:14px;line-height:1.25;overflow-wrap:anywhere}.stat span{font-size:11px;color:var(--muted)}
 .stat em{display:block;font-style:normal;font-size:11px;color:var(--muted)}
 .badge{font-size:11px;padding:2px 7px;border-radius:999px;border:1px solid var(--line);color:var(--muted);white-space:nowrap}
 .badge.flag{color:var(--flag);border-color:var(--flag);background:var(--flag-soft)}
@@ -125,10 +136,10 @@ function colors(team){
   return {c:t.color||hashColor(team,36),a:t.alt||hashColor(team+'x',78)};
 }
 let helmetN=0;
-function helmet(team,flip,big){
+function helmet(team,flip,big,sm){
   const {c,a}=colors(team), id='hc'+(helmetN++);
   const shell='M6 22C6 11 14 4 25 4c9 0 16 5 16 14v5c0 2-1 3-3 3H23c-2 0-3 2-5 4-1 1-2 2-4 2H11C8 32 6 28 6 22z';
-  return `<svg class="helmet${flip?' flip':''}${big?' big':''}" viewBox="0 0 48 34" width="40" height="29" role="img" aria-label="${esc(team)} helmet icon">
+  return `<svg class="helmet${flip?' flip':''}${big?' big':''}${sm?' sm':''}" viewBox="0 0 48 34" width="40" height="29" role="img" aria-label="${esc(team)} helmet icon">
    <clipPath id="${id}"><path d="${shell}"/></clipPath>
    <path d="${shell}" fill="${esc(c)}" stroke="rgba(0,0,0,.55)" stroke-width="1.2"/>
    <path d="M10 6C17 5 28 5 36 12" fill="none" stroke="${esc(a)}" stroke-width="4" clip-path="url(#${id})"/>
@@ -249,15 +260,37 @@ function record(){
   <p class="note">Margin error is average points off (lower is better). The model lands within about 0.2 points of the betting market. Against-the-spread and over/under results sit near a coin flip (break-even is about 52.4% at standard -110 pricing), so the model has not shown a betting edge. Brier score measures probability quality (0.25 = coin flip, lower is better).</p></div>`;
 }
 
+const pc=x=>x==null?'—':(x>=0.995?'>99%':x<0.005?(x>0?'<1%':'0%'):Math.round(x*100)+'%');
 function playoff(){
-  const post=ST.games.filter(g=>g.post);
+  const P=ST.playoff, post=ST.games.filter(g=>g.post);
   const cfp=post.filter(g=>/playoff/i.test(g.notes||'')), other=post.filter(g=>!/playoff/i.test(g.notes||''));
-  let html=`<div class="panel"><h2>Playoff &amp; bowls</h2><p class="sub">Postseason games appear here automatically once the schedule publishes them, with the same pick, spread and total as any other game.</p>`;
-  if(!post.length) html+=`<div class="empty">No postseason games scheduled yet. The playoff field is set after conference championship weekend.</div>`;
-  html+=`</div>`;
-  if(cfp.length) html+=`<div class="day">College Football Playoff</div><div class="grid">${cfp.map(card).join('')}</div>`;
+  let html='';
+  if(P&&P.status==='ok'&&P.teams.length){
+    const top=[...P.teams].sort((a,b)=>b.p_champion-a.p_champion)[0];
+    html+=`<div class="panel"><h2>Playoff odds</h2>
+    <p class="sub">${P.n_sims.toLocaleString()} simulations of the rest of the season: remaining games, conference title games, the selection committee, then the 12-team bracket. Final field is announced Sunday, Dec. 6.</p>
+    <div class="kpis"><div class="stat"><b>${esc(top.team)}</b><span>Best title odds (${pc(top.p_champion)})</span></div>
+      <div class="stat"><b>${P.teams.filter(t=>t.p_playoff>=0.5).length}</b><span>Teams more likely in than out</span></div></div>
+    <div style="overflow-x:auto"><table><tr><th>Team</th><th class="n">Record</th><th class="n">Make playoff</th><th class="n">Top-4 bye</th><th class="n">Win conf.</th><th class="n">Semifinal</th><th class="n">Final</th><th class="n">Title</th></tr>
+    ${P.teams.slice(0,25).map(t=>`<tr><td><div class="tm">${helmet(t.team,false,false,true)}<span>${esc(t.team)}</span><span class="badge">${esc(t.conf==='FBS Independents'?'Ind.':(t.conf||''))}</span></div></td>
+      <td class="n">${esc(t.record)}</td><td class="n"><b>${pc(t.p_playoff)}</b></td><td class="n">${pc(t.p_bye)}</td><td class="n">${pc(t.p_conf_champ)}</td><td class="n">${pc(t.p_semifinal)}</td><td class="n">${pc(t.p_final)}</td><td class="n">${pc(t.p_champion)}</td></tr>`).join('')}</table></div>
+    <details><summary>How this is calculated, and what it leaves out</summary><ul>${P.assumptions.map(a=>`<li>${esc(a)}</li>`).join('')}</ul></details></div>`;
+    if(P.bracket){
+      html+=`<div class="panel" style="margin-top:14px"><h2>Projected bracket</h2>
+      <p class="sub">The 12 likeliest teams, seeded by average seed across simulations, with the favorite advancing in each game. Percentages are each team's chance to win that matchup. Top four seeds get byes; there is no re-seeding.</p>
+      <div class="rounds">${P.bracket.rounds.map(r=>`<div class="round"><h4>${esc(r.name)}</h4>${r.games.map(g=>`<div class="mgame">
+        <div class="mt ${g.winner===g.a.team?'w':''}">${helmet(g.a.team,false,false,true)}<span>${g.a.seed?g.a.seed+' ':''}${esc(g.a.team)}</span><b>${Math.round(g.p_a*100)}%</b></div>
+        <div class="mt ${g.winner===g.b.team?'w':''}">${helmet(g.b.team,false,false,true)}<span>${g.b.seed?g.b.seed+' ':''}${esc(g.b.team)}</span><b>${100-Math.round(g.p_a*100)}%</b></div>
+        ${g.host?`<small>at ${esc(g.host)}</small>`:''}</div>`).join('')}</div>`).join('')}</div>
+      <p class="note">Projected champion if favorites always win: <b>${esc(P.bracket.champion)}</b>. Odds above account for upsets, so the team with the best title odds can differ.</p></div>`;
+    }
+  } else if(P&&P.status==='field_set'){
+    html+=`<div class="panel"><h2>Playoff field is set</h2><p class="sub">The committee has picked the field, so the odds simulation has done its job. The actual playoff games and their predictions are below.</p></div>`;
+  } else {
+    html+=`<div class="panel"><h2>Playoff odds</h2><div class="empty">Playoff odds and the projected bracket appear here after the next scheduled update.</div></div>`;
+  }
+  if(cfp.length) html+=`<div class="day">College Football Playoff games</div><div class="grid">${cfp.map(card).join('')}</div>`;
   if(other.length) html+=`<div class="day">Bowl games</div><div class="grid">${other.map(card).join('')}</div>`;
-  if(post.length) html+=`<p class="note">Advancement odds for the full bracket are not included yet.</p>`;
   view.innerHTML=html; bindCards();
 }
 
@@ -284,9 +317,9 @@ document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{ST.tab=b.datas
 
 async function init(){
   try{
-    const [p,r,t]=await Promise.all([getJSON('predictions.json'),getJSON('record.json',true),getJSON('teams.json',true)]);
+    const [p,r,t,po]=await Promise.all([getJSON('predictions.json'),getJSON('record.json',true),getJSON('teams.json',true),getJSON('playoff.json',true)]);
     const arr=Array.isArray(p)?p:(p.games||[]);
-    ST.teams=t||{}; ST.record=r;
+    ST.teams=t||{}; ST.record=r; ST.playoff=po;
     ST.games=arr.map(prep).sort((a,b)=>a.d-b.d);
     ST.games.forEach(g=>{g.flag=Math.abs(g.diff)>=3});
     if(p.generated_at) $('#updated').textContent='Updated '+stampFmt.format(parseDate(p.generated_at))+' CT.';

@@ -132,6 +132,19 @@ def cmd_update(a):
     df = load_all()
     run_predict(df, s, f"{DOCS}/predictions.json", True, True,
                 log_path=f"{DOCS}/log.json", record_path=f"{DOCS}/record.json")
+    cmd_playoff(df, s)
+
+
+def cmd_playoff(df=None, season=None, sims=10000):
+    """Playoff odds. Isolated so a failure here never blocks the daily predictions."""
+    import traceback
+    try:
+        import playoff
+        playoff.run(df if df is not None else load_all(), season or current_season(),
+                    f"{DOCS}/playoff.json", n_sims=sims)
+    except Exception:
+        traceback.print_exc()
+        print("Warning: playoff odds step failed; predictions are unaffected.")
 
 
 def cmd_history_files(a):
@@ -461,11 +474,12 @@ def run_predict(df, season, out_path, power4_only=True, use_line=True,
 
 
 # ---------------------------------------------------------------------- demo
-def synthetic_league(seasons=range(2019, 2027), n_teams=60, seed=3, last_done_week=10):
+def synthetic_league(seasons=range(2019, 2027), n_teams=60, seed=3, last_done_week=10, confs=None):
     """Fake league with known team strength so we can confirm the pipeline learns it."""
     rng = np.random.default_rng(seed)
     teams = [f"Team{i:02d}" for i in range(n_teams)]
-    conf = {t: ["SEC", "Big Ten", "Big 12", "ACC"][i % 4] for i, t in enumerate(teams)}
+    confs = confs or ["SEC", "Big Ten", "Big 12", "ACC"]
+    conf = {t: confs[i % len(confs)] for i, t in enumerate(teams)}
     strength = {t: rng.normal(0, 9) for t in teams}
     games, lines, gid = [], [], 1
     for yr in seasons:
@@ -518,6 +532,7 @@ def main():
     f.add_argument("--start", type=int, default=2015); f.add_argument("--end", type=int, default=current_season())
     f.add_argument("--current", action="store_true", help="only the in-progress season")
     sub.add_parser("teams")
+    pf = sub.add_parser("playoff"); pf.add_argument("--sims", type=int, default=10000)
     u = sub.add_parser("update"); u.add_argument("--history-start", type=int, default=2018)
     sub.add_parser("history-files")
     b = sub.add_parser("backtest"); b.add_argument("--test-season", type=int, required=True); b.add_argument("--all-fbs", action="store_true")
@@ -530,6 +545,8 @@ def main():
         cmd_fetch(a)
     elif a.cmd == "teams":
         cmd_teams()
+    elif a.cmd == "playoff":
+        cmd_playoff(sims=a.sims)
     elif a.cmd == "update":
         cmd_update(a)
     elif a.cmd == "history-files":

@@ -52,6 +52,21 @@ After a minute or two your site is live at:
 
 ## Files
 - `cfb_predictor.py`: the model and the update job
+- `playoff.py`: the playoff odds simulator
 - `.github/workflows/update.yml`: the schedule
 - `docs/`: the website and the files the job rewrites (`predictions.json`, `record.json`, `log.json`, `teams.json`)
-- `tests/test_pipeline.py`: offline self-check (`python3 tests/test_pipeline.py`)
+- `tests/`: offline self-checks (`python3 tests/test_pipeline.py`, `python3 tests/test_playoff.py`)
+
+## Updating an existing repo with a new version of these files
+1. In GitHub Desktop click **Fetch origin**, then **Pull origin** if it appears. (The scheduled job saves new
+   files to GitHub, so your computer's copy can be behind.)
+2. Unzip the new zip and copy everything over your `cfb-forecast` folder, replacing files when asked.
+3. Back in GitHub Desktop you'll see the changed files. Type a short summary (like "Add playoff odds"), click
+   **Commit to main**, then **Push origin**.
+4. On github.com: **Actions → Update predictions → Run workflow** to refresh right away.
+Ignore stray files such as `.project` that your computer creates; don't commit them.
+
+## Playoff odds
+The job also writes `docs/playoff.json` (chance of making the playoff, getting a bye, winning each round, plus a
+projected bracket). If that step ever fails, the rest of the site keeps updating and the log shows a warning.
+After the committee sets the field (Dec. 6), the odds panel steps aside and the real playoff games get predictions.
