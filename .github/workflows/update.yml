@@ -1,0 +1,53 @@
+name: Update predictions
+
+# Quota math: each run costs about 4 CFBD requests (current season only), so roughly 175 a month
+# against the 1,000 free. The very first run also downloads 2018 onward once (~35 requests).
+on:
+  schedule:
+    - cron: '0 12 * * *'       # every day, 6:00 AM Central
+    - cron: '0 17,23 * * 6'    # Saturdays, midday and evening (lines move on game day)
+    - cron: '0 4 * * 0'        # early Sunday morning, grades Saturday's late games
+  workflow_dispatch:           # lets you press "Run workflow" manually
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-predictions
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Refresh data, predict, grade
+        env:
+          CFBD_API_KEY: ${{ secrets.CFBD_API_KEY }}
+        run: python cfb_predictor.py update
+
+      - name: Commit changes
+        run: |
+          git config user.name "forecast-bot"
+          git config user.email "forecast-bot@users.noreply.github.com"
+          git add docs
+          # Save raw data for FINISHED seasons once, so later runs don't spend quota re-downloading it.
+          # The in-progress season is never committed (it changes every run and would bloat the repo).
+          for f in $(python cfb_predictor.py history-files); do git add -f "$f"; done
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+          else
+            git commit -m "Update predictions"
+            git pull --rebase
+            git push
+          fi

@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gridiron Forecast – Power 4 Game Predictions</title>
+<style>
+:root{
+  --bg:#f5f4ef; --card:#ffffff; --ink:#16231b; --muted:#5d6b62; --line:#dcd9cd;
+  --accent:#1f6b3a; --accent-soft:#e3f0e7; --warn:#a15c00; --warn-soft:#fbefd9;
+  --home:#1f6b3a; --away:#8a5a2b; --flag:#7a2e8e; --flag-soft:#f1e4f6; --good:#1f6b3a; --bad:#a3322a;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0f1712; --card:#17221b; --ink:#e8efe9; --muted:#97a69c; --line:#27372c;
+    --accent:#58c07d; --accent-soft:#1c3425; --warn:#f0b35a; --warn-soft:#3a2d14; --home:#58c07d; --away:#d89a5a;
+    --flag:#d9a3ea; --flag-soft:#33203b; --good:#58c07d; --bad:#e07b72;}
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{padding:22px 20px 0;max-width:1000px;margin:0 auto}
+h1{margin:0;font-size:24px;letter-spacing:-.02em}
+h1 span{color:var(--accent)}
+.sub{color:var(--muted);margin:4px 0 14px}
+.banner{background:var(--warn-soft);color:var(--warn);border-radius:10px;padding:10px 12px;font-size:13px;margin-bottom:14px}
+nav{display:flex;gap:4px;border-bottom:1px solid var(--line);overflow-x:auto}
+nav button{background:none;border:0;padding:10px 14px;font:inherit;color:var(--muted);cursor:pointer;border-bottom:2px solid transparent;white-space:nowrap}
+nav button[aria-selected=true]{color:var(--ink);border-color:var(--accent);font-weight:600}
+main{max-width:1000px;margin:0 auto;padding:16px 20px 60px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:5px 12px;font:inherit;font-size:13px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--accent);color:#fff;border-color:var(--accent)}
+.count{font-size:13px;color:var(--muted);margin:8px 0 0}
+.day{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:18px 0 8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:12px}
+.game{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;cursor:pointer;text-align:left;font:inherit;color:inherit;width:100%}
+.game:hover,.game:focus-visible{border-color:var(--accent);outline:none}
+.meta{display:flex;justify-content:space-between;gap:8px;font-size:12px;color:var(--muted);margin-bottom:8px}
+.teams{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px}
+.team{display:flex;align-items:center;gap:8px;min-width:0}
+.team.home{justify-content:flex-end;text-align:right}
+.team .nm{min-width:0}
+.t{font-weight:600;line-height:1.2}.t small{display:block;font-weight:400;color:var(--muted);font-size:12px}
+.helmet{flex:none;display:block}
+.helmet.flip{transform:scaleX(-1)}
+.helmet.big{width:60px;height:43px}
+.bar{height:8px;border-radius:4px;background:var(--away);overflow:hidden;margin:12px 0 6px;display:flex}
+.bar i{display:block;background:var(--home)}
+.nums{display:flex;justify-content:space-between;font-size:12px;color:var(--muted)}
+.row3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
+.stat{background:var(--bg);border-radius:8px;padding:6px 8px;min-width:0}
+.stat b{display:block;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.stat span{font-size:11px;color:var(--muted)}
+.stat em{display:block;font-style:normal;font-size:11px;color:var(--muted)}
+.badge{font-size:11px;padding:2px 7px;border-radius:999px;border:1px solid var(--line);color:var(--muted);white-space:nowrap}
+.badge.flag{color:var(--flag);border-color:var(--flag);background:var(--flag-soft)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-top:6px}
+.panel h2{margin:0 0 4px;font-size:20px}
+.back{background:none;border:0;color:var(--accent);cursor:pointer;font:inherit;padding:0;margin-bottom:10px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+td,th{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;color:var(--muted);font-weight:500}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.ok{color:var(--good);font-weight:600}.no{color:var(--bad);font-weight:600}.na{color:var(--muted)}
+.slider{display:flex;align-items:center;gap:10px;margin:12px 0}
+.slider input{flex:1}
+.empty{color:var(--muted);text-align:center;padding:28px 12px}
+.note{font-size:13px;color:var(--muted);margin:10px 0 0}
+.matchup{display:flex;align-items:center;justify-content:center;gap:14px;margin:6px 0 4px;flex-wrap:wrap}
+.matchup .t{font-size:18px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:12px 0}
+.kpis .stat b{font-size:18px}
+footer{max-width:1000px;margin:0 auto;padding:0 20px 40px;font-size:12px;color:var(--muted)}
+</style>
+</head>
+<body>
+<header>
+  <h1>Gridiron <span>Forecast</span></h1>
+  <p class="sub">Power 4 game predictions, refreshed automatically through the playoff. <span id="updated"></span></p>
+  <div class="banner"><b>Model output, not betting advice.</b> Picks, spreads and totals come from a rating-plus-gradient-boosting model that also sees the betting line. In backtests it tracked the market closely but did not beat it, and it cannot see injuries or quarterback changes. Market lines move before kickoff.</div>
+  <nav role="tablist">
+    <button role="tab" aria-selected="true" data-tab="slate">Upcoming</button>
+    <button role="tab" aria-selected="false" data-tab="record">Track record</button>
+    <button role="tab" aria-selected="false" data-tab="playoff">Playoff &amp; bowls</button>
+    <button role="tab" aria-selected="false" data-tab="build">About</button>
+  </nav>
+</header>
+<main id="view"><div class="empty">Loading predictions…</div></main>
+<footer>Data: CollegeFootballData.com. Helmet icons are generic and use each school's primary and secondary colors; they are not official team marks.</footer>
+
+<script>
+// ---------- Data loading (files are rewritten by the scheduled update job) ----------
+const ST={tab:'slate',filter:'All',game:null,adj:0,predictions:null,record:null,teams:{}};
+const $=s=>document.querySelector(s);
+const view=$('#view');
+async function getJSON(name,optional){
+  try{const r=await fetch(name+'?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error(r.status);return await r.json()}
+  catch(e){if(optional)return null;throw e}
+}
+
+// ---------- Helpers ----------
+const FALLBACK_CONF={
+ SEC:['Ole Miss','Mississippi State','Florida','Texas A&M','Texas','Kentucky','Arkansas','LSU','Vanderbilt','Tennessee','Alabama','Auburn','Missouri','Oklahoma','Georgia','South Carolina'],
+ 'Big Ten':['Iowa','Nebraska','Wisconsin','Minnesota','Ohio State','Michigan','Northwestern','Illinois','Maryland','Penn State','UCLA','USC','Rutgers','Michigan State','Indiana','Purdue','Oregon','Washington'],
+ 'Big 12':['Texas Tech','TCU','Utah','West Virginia','Colorado','UCF','Iowa State','Kansas State','BYU','Cincinnati','Oklahoma State','Kansas','Arizona','Arizona State','Houston','Baylor'],
+ ACC:['Florida State','Miami','Boston College','North Carolina','NC State','Syracuse','Clemson','Virginia Tech','Virginia','Wake Forest','Duke','Stanford','SMU','California','Pittsburgh','Louisville','Georgia Tech']
+};
+function confOf(team,apiConf){
+  if(apiConf) return /independ/i.test(apiConf)?'Ind.':apiConf;
+  for(const k in FALLBACK_CONF) if(FALLBACK_CONF[k].includes(team)) return k;
+  return 'Ind.';
+}
+const dayFmt=new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',weekday:'short',month:'short',day:'numeric'});
+const timeFmt=new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',hour:'numeric',minute:'2-digit'});
+const stampFmt=new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',weekday:'short',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});
+const SD=14.6; // residual std dev of game margin (points) from backtests
+function Phi(x){const t=1/(1+0.2316419*Math.abs(x)),d=0.3989423*Math.exp(-x*x/2);
+  const p=d*t*(0.3193815+t*(-0.3565638+t*(1.781478+t*(-1.821256+t*1.330274))));return x>0?1-p:p}
+const fmt=n=>(Math.round(n*2)/2).toFixed(1).replace(/\.0$/,'');
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const parseDate=s=>new Date(String(s).replace(' ','T'));
+
+// ---------- Helmet icons (generic, school colors only) ----------
+function hashColor(name,l){let h=0;for(const ch of name)h=(h*31+ch.charCodeAt(0))>>>0;return `hsl(${h%360} 42% ${l}%)`}
+function colors(team){
+  const t=ST.teams[team]||{};
+  return {c:t.color||hashColor(team,36),a:t.alt||hashColor(team+'x',78)};
+}
+let helmetN=0;
+function helmet(team,flip,big){
+  const {c,a}=colors(team), id='hc'+(helmetN++);
+  const shell='M6 22C6 11 14 4 25 4c9 0 16 5 16 14v5c0 2-1 3-3 3H23c-2 0-3 2-5 4-1 1-2 2-4 2H11C8 32 6 28 6 22z';
+  return `<svg class="helmet${flip?' flip':''}${big?' big':''}" viewBox="0 0 48 34" width="40" height="29" role="img" aria-label="${esc(team)} helmet icon">
+   <clipPath id="${id}"><path d="${shell}"/></clipPath>
+   <path d="${shell}" fill="${esc(c)}" stroke="rgba(0,0,0,.55)" stroke-width="1.2"/>
+   <path d="M10 6C17 5 28 5 36 12" fill="none" stroke="${esc(a)}" stroke-width="4" clip-path="url(#${id})"/>
+   <ellipse cx="18" cy="21" rx="3" ry="3.4" fill="rgba(0,0,0,.35)"/>
+   <path d="M41 15h4.5c1 0 1.5.6 1.5 1.5V25c0 1-.6 1.5-1.5 1.5H37M41 20.5h6" fill="none" stroke="#8d9693" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+}
+// If you add your own licensed team images later, wire them in here (e.g. docs/helmets/<team>.png).
+
+// ---------- Game model ----------
+function prep(r){
+  const d=parseDate(r.date), hc=confOf(r.home,r.home_conf), ac=confOf(r.away,r.away_conf);
+  const margin=-r.spread_home, mm=r.market_spread_home==null?null:-r.market_spread_home;
+  return {...r,d,day:dayFmt.format(d),time:timeFmt.format(d)+' CT',hc,ac,
+    conf:hc===ac?hc:(hc+' / '+ac),margin,mm,diff:mm==null?0:margin-mm,
+    tdiff:r.market_total==null?0:r.total-r.market_total,
+    started:d<new Date(),post:r.season_type==='postseason'};
+}
+const favOf=(g,m)=>m>=0?{name:g.home,m}:{name:g.away,m:-m};
+const mktLine=g=>{if(g.mm==null)return '—';const f=favOf(g,g.mm);return `${f.name} -${fmt(f.m)}`};
+const shortName=n=>n.length>14?n.split(' ').slice(-1)[0]:n;
+
+function card(g){
+  const p=g.home_win_prob,f=favOf(g,g.margin);
+  return `<button class="game" data-id="${g.id}">
+    <div class="meta"><span>${g.time} · ${esc(g.conf)}</span>${g.started?'<span class="badge">started</span>':(g.flag?'<span class="badge flag">differs from market</span>':'')}</div>
+    <div class="teams">
+      <div class="team">${helmet(g.away,false)}<div class="nm t">${esc(g.away)}<small>Away</small></div></div>
+      <div style="color:var(--muted)">at</div>
+      <div class="team home"><div class="nm t">${esc(g.home)}<small>Home</small></div>${helmet(g.home,true)}</div>
+    </div>
+    <div class="bar"><i style="width:${p}%"></i></div>
+    <div class="nums"><span>${esc(g.home)} ${p.toFixed(1)}%</span><span>${esc(g.away)} ${(100-p).toFixed(1)}%</span></div>
+    <div class="row3">
+      <div class="stat"><b>${esc(g.pick)}</b><span>Pick</span></div>
+      <div class="stat"><b>${esc(shortName(f.name))} -${fmt(f.m)}</b><span>Model spread</span><em>Mkt: ${esc(mktLine(g))}</em></div>
+      <div class="stat"><b>${fmt(g.total)}</b><span>Model total</span><em>Mkt: ${g.market_total==null?'—':fmt(g.market_total)}</em></div>
+    </div></button>`;
+}
+function bindCards(){view.querySelectorAll('.game').forEach(b=>b.onclick=()=>{ST.game=+b.dataset.id;ST.adj=0;render();window.scrollTo(0,0)})}
+
+// ---------- Views ----------
+function slate(){
+  const all=ST.games;
+  const chips=['All','SEC','Big Ten','Big 12','ACC','Differs from market'];
+  const match=g=>ST.filter==='All'||(ST.filter==='Differs from market'?g.flag:(g.hc===ST.filter||g.ac===ST.filter));
+  const list=all.filter(match);
+  if(!ST.games.length){
+    view.innerHTML=`<div class="panel"><div class="empty"><b>No upcoming games right now.</b><br>The season may be between games or finished. New predictions appear here automatically as games are scheduled.</div></div>`;return}
+  let html=`<div class="filters">${chips.map(c=>`<button class="chip" aria-pressed="${ST.filter===c}" data-f="${esc(c)}">${esc(c)}</button>`).join('')}</div>`;
+  html+=`<div class="count">${list.length} game${list.length===1?'':'s'} · ${ST.games.filter(g=>g.flag).length} where the model's spread differs from the market by 3+ points · times in Central</div>`;
+  const days=[...new Set(list.map(g=>g.day))];
+  if(!list.length) html+='<div class="empty">No games match this filter.</div>';
+  days.forEach(d=>{html+=`<div class="day">${esc(d)}</div><div class="grid">${list.filter(g=>g.day===d).map(card).join('')}</div>`});
+  view.innerHTML=html;
+  view.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{ST.filter=b.dataset.f;render()});
+  bindCards();
+}
+
+function detail(){
+  const g=ST.games.find(x=>x.id===ST.game);
+  if(!g){ST.game=null;return slate()}
+  const margin=g.margin+ST.adj, p=Math.min(99,Math.max(1,100*Phi(margin/SD))), f=favOf(g,margin), pick=margin>=0?g.home:g.away;
+  const dTxt=g.mm==null?'No market line available yet.':
+    (Math.abs(g.margin-g.mm)<1?'Model and market agree on the spread.':
+     `Model has ${esc(g.margin>g.mm?g.home:g.away)} ${fmt(Math.abs(g.margin-g.mm))} points better than the market does.`);
+  const tTxt=g.market_total==null?'':(Math.abs(g.tdiff)<1?' Totals roughly agree.':` Model total is ${fmt(Math.abs(g.tdiff))} ${g.tdiff>0?'above':'below'} the market.`);
+  view.innerHTML=`<button class="back" id="back">← Back to games</button>
+  <div class="panel">
+    <div class="meta"><span>${esc(g.day)} · ${esc(g.time)} · ${esc(g.conf)}${g.neutral?' · neutral site':''}${g.notes?' · '+esc(g.notes):''}</span>${g.flag?'<span class="badge flag">differs from market</span>':''}</div>
+    <div class="matchup">${helmet(g.away,false,true)}<div class="t">${esc(g.away)}</div><span style="color:var(--muted)">at</span><div class="t">${esc(g.home)}</div>${helmet(g.home,true,true)}</div>
+    <div class="bar" style="height:12px"><i style="width:${p}%"></i></div>
+    <div class="nums"><span>${esc(g.home)} ${p.toFixed(1)}%</span><span>${esc(g.away)} ${(100-p).toFixed(1)}%</span></div>
+    <div class="row3">
+      <div class="stat"><b>${esc(pick)}</b><span>Pick</span></div>
+      <div class="stat"><b>${esc(f.name)} -${fmt(f.m)}</b><span>Model spread</span></div>
+      <div class="stat"><b>${fmt(g.total)}</b><span>Model total</span></div>
+    </div>
+    <h3 style="margin:20px 0 4px;font-size:15px">Model vs. market</h3>
+    <table><tr><th></th><th class="n">Model</th><th class="n">Market</th></tr>
+      <tr><td>Spread</td><td class="n">${esc(f.name)} -${fmt(f.m)}</td><td class="n">${ST.adj?'(adjusted)':esc(mktLine(g))}</td></tr>
+      <tr><td>Total</td><td class="n">${fmt(g.total)}</td><td class="n">${g.market_total==null?'—':fmt(g.market_total)}</td></tr></table>
+    <p class="note">${dTxt}${tTxt}</p>
+    <h3 style="margin:20px 0 4px;font-size:15px">Try an adjustment</h3>
+    <div class="sub" style="margin:0">Shift the expected margin to see what a late injury or quarterback change would do to the pick. The model can't see that news, so this is the manual override.</div>
+    <div class="slider"><span style="font-size:12px;color:var(--muted)">Favors ${esc(g.away)}</span><input id="adj" type="range" min="-14" max="14" step="1" value="${ST.adj}" aria-label="Margin adjustment in points"><span style="font-size:12px;color:var(--muted)">Favors ${esc(g.home)}</span></div>
+    <div class="note">Adjustment: ${ST.adj>0?'+':''}${ST.adj} points toward ${esc(ST.adj>=0?g.home:g.away)}. Win probability uses a ${SD}-point margin spread from backtests.</div>
+  </div>`;
+  $('#back').onclick=()=>{ST.game=null;render()};
+  $('#adj').oninput=e=>{ST.adj=+e.target.value;detail();$('#adj').focus()};
+}
+
+const rec=r=>r&&(r.wins+r.losses)?`${r.wins}-${r.losses} (${(100*r.wins/(r.wins+r.losses)).toFixed(1)}%)`:'—';
+function mark(v){return v===true?'<span class="ok">✓</span>':v===false?'<span class="no">✗</span>':'<span class="na">–</span>'}
+function record(){
+  const R=ST.record, S=R&&R.summary;
+  let live='';
+  if(S){
+    live=`<h3 style="margin:6px 0 0;font-size:15px">This season, graded live</h3>
+    <p class="note" style="margin-top:2px">Each pick is locked in before kickoff and graded against the market line recorded at that time. ${S.games} finished games so far.</p>
+    <div class="kpis">
+      <div class="stat"><b>${rec(S.straight_up)}</b><span>Straight-up winners</span></div>
+      <div class="stat"><b>${rec(S.vs_spread)}</b><span>Model side vs. spread</span></div>
+      <div class="stat"><b>${rec(S.over_under)}</b><span>Model side on totals</span></div>
+      <div class="stat"><b>${S.margin_mae_model.toFixed(1)}${S.margin_mae_market!=null?' vs '+S.margin_mae_market.toFixed(1):''}</b><span>Avg. margin error (model vs. market)</span></div>
+    </div>
+    <div style="overflow-x:auto"><table><tr><th>Game</th><th class="n">Score</th><th class="n">Model margin</th><th class="n">Winner</th><th class="n">Spread</th><th class="n">Total</th></tr>
+    ${R.recent.map(g=>`<tr><td>${esc(g.away)} at ${esc(g.home)}</td><td class="n">${g.away_pts}-${g.home_pts}</td><td class="n">${esc(g.pred_margin>=0?g.home:g.away)} ${fmt(Math.abs(g.pred_margin))}</td><td class="n">${mark(g.su)}</td><td class="n">${mark(g.ats)}</td><td class="n">${mark(g.ou)}</td></tr>`).join('')}</table></div>
+    <hr style="border:0;border-top:1px solid var(--line);margin:22px 0">`;
+  } else {
+    live=`<p class="note" style="margin-top:0"><b>Live season record:</b> starts filling in after the first logged picks finish. It grades automatically once the scheduled update sees final scores.</p><hr style="border:0;border-top:1px solid var(--line);margin:18px 0">`;
+  }
+  const rows=[['2025',524,'11.5','11.4','77.7%','79.8%','52.2%','50.2%','0.140'],['2024',526,'12.0','11.8','74.7%','74.8%','50.5%','52.1%','0.160']];
+  view.innerHTML=`<div class="panel"><h2>Track record</h2>${live}
+  <h3 style="margin:0 0 4px;font-size:15px">Backtests (trained only on earlier seasons)</h3>
+  <p class="note" style="margin-top:0">All games involving a Power 4 team.</p>
+  <div style="overflow-x:auto"><table><tr><th>Season</th><th class="n">Games</th><th class="n">Margin err. (model)</th><th class="n">Margin err. (market)</th><th class="n">Winner (model)</th><th class="n">Winner (market)</th><th class="n">Vs. spread</th><th class="n">Over/under</th><th class="n">Brier</th></tr>
+  ${rows.map(r=>`<tr>${r.map((c,i)=>`<td${i?' class="n"':''}>${c}</td>`).join('')}</tr>`).join('')}</table></div>
+  <p class="note">Margin error is average points off (lower is better). The model lands within about 0.2 points of the betting market. Against-the-spread and over/under results sit near a coin flip (break-even is about 52.4% at standard -110 pricing), so the model has not shown a betting edge. Brier score measures probability quality (0.25 = coin flip, lower is better).</p></div>`;
+}
+
+function playoff(){
+  const post=ST.games.filter(g=>g.post);
+  const cfp=post.filter(g=>/playoff/i.test(g.notes||'')), other=post.filter(g=>!/playoff/i.test(g.notes||''));
+  let html=`<div class="panel"><h2>Playoff &amp; bowls</h2><p class="sub">Postseason games appear here automatically once the schedule publishes them, with the same pick, spread and total as any other game.</p>`;
+  if(!post.length) html+=`<div class="empty">No postseason games scheduled yet. The playoff field is set after conference championship weekend.</div>`;
+  html+=`</div>`;
+  if(cfp.length) html+=`<div class="day">College Football Playoff</div><div class="grid">${cfp.map(card).join('')}</div>`;
+  if(other.length) html+=`<div class="day">Bowl games</div><div class="grid">${other.map(card).join('')}</div>`;
+  if(post.length) html+=`<p class="note">Advancement odds for the full bracket are not included yet.</p>`;
+  view.innerHTML=html; bindCards();
+}
+
+function about(){
+  view.innerHTML=`<div class="panel"><h2>About the model</h2>
+  <table><tr><th>Piece</th><th>Details</th></tr>
+    <tr><td>Team ratings</td><td>Margin-based rating updated after every game, with a home-field bonus and offseason regression</td></tr>
+    <tr><td>Recent form</td><td>Rolling points scored and allowed, rest days, conference and postseason flags</td></tr>
+    <tr><td>Market line</td><td>Fed in as an input; this cut margin error by roughly 1 to 2 points in backtests</td></tr>
+    <tr><td>Method</td><td>Gradient-boosted trees for margin and total, trained on 2018 onward</td></tr>
+    <tr><td>Refresh</td><td>Rebuilt automatically each morning, and more often on Saturdays</td></tr>
+    <tr><td>Not included</td><td>Injuries, quarterback changes and transfer-portal moves. Use the adjustment slider on a game page.</td></tr></table>
+  <p class="note">This site does not give betting advice.</p></div>`;
+}
+
+function render(){
+  document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-selected',b.dataset.tab===ST.tab));
+  if(ST.tab==='slate') (ST.game?detail():slate());
+  else if(ST.tab==='record') record();
+  else if(ST.tab==='playoff') playoff();
+  else about();
+}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{ST.tab=b.dataset.tab;ST.game=null;render()});
+
+async function init(){
+  try{
+    const [p,r,t]=await Promise.all([getJSON('predictions.json'),getJSON('record.json',true),getJSON('teams.json',true)]);
+    const arr=Array.isArray(p)?p:(p.games||[]);
+    ST.teams=t||{}; ST.record=r;
+    ST.games=arr.map(prep).sort((a,b)=>a.d-b.d);
+    ST.games.forEach(g=>{g.flag=Math.abs(g.diff)>=3});
+    if(p.generated_at) $('#updated').textContent='Updated '+stampFmt.format(parseDate(p.generated_at))+' CT.';
+  }catch(e){
+    ST.games=[];
+    view.innerHTML=`<div class="panel"><div class="empty"><b>Couldn't load predictions.</b><br>If you opened this file directly from your computer, view it through the hosted site instead. Browsers block local files from loading data.</div></div>`;
+    return;
+  }
+  render();
+}
+const ready=init();
+</script>
+</body>
+</html>
