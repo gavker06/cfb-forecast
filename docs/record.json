@@ -1,6 +1,53 @@
 {
- "generated_at": "2026-11-26T20:37:18.880021+00:00",
+ "generated_at": "2026-11-27T20:23:31.655152+00:00",
  "season": 2026,
- "summary": null,
- "recent": []
+ "summary": {
+  "games": 2,
+  "straight_up": {
+   "wins": 2,
+   "losses": 0
+  },
+  "vs_spread": {
+   "wins": 1,
+   "losses": 0
+  },
+  "over_under": {
+   "wins": 1,
+   "losses": 1
+  },
+  "margin_mae_model": 12.5,
+  "margin_mae_market": 13.625
+ },
+ "recent": [
+  {
+   "id": 401858536,
+   "date": "2026-11-27T17:00:00+00:00",
+   "home": "Iowa",
+   "away": "Nebraska",
+   "home_pts": 31,
+   "away_pts": 7,
+   "pred_margin": 6.0,
+   "pred_total": 42.5,
+   "market_spread_home": -3.75,
+   "market_total": 40.75,
+   "su": true,
+   "ats": true,
+   "ou": false
+  },
+  {
+   "id": 401856879,
+   "date": "2026-11-27T01:00:00+00:00",
+   "home": "Texas Tech",
+   "away": "TCU",
+   "home_pts": 48,
+   "away_pts": 27,
+   "pred_margin": 14.0,
+   "pred_total": 50.0,
+   "market_spread_home": -14.0,
+   "market_total": 46.75,
+   "su": true,
+   "ats": null,
+   "ou": true
+  }
+ ]
 }
