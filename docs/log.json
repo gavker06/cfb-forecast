@@ -532,12 +532,12 @@
   "season_type": "regular",
   "notes": null,
   "pick": "Oklahoma State",
-  "home_win_prob": 68.6,
-  "spread_home": -7.0,
-  "total": 69.0,
+  "home_win_prob": 70.3,
+  "spread_home": -8.0,
+  "total": 69.5,
   "market_spread_home": -5.75,
   "market_total": 65.5,
-  "logged_at": "2026-11-28T19:12:17.130400+00:00"
+  "logged_at": "2026-11-28T22:39:49.905178+00:00"
  },
  "401856765": {
   "id": 401856765,
@@ -552,12 +552,12 @@
   "season_type": "regular",
   "notes": null,
   "pick": "Tennessee",
-  "home_win_prob": 17.6,
-  "spread_home": 14.0,
+  "home_win_prob": 19.0,
+  "spread_home": 13.0,
   "total": 44.5,
   "market_spread_home": 13.5,
-  "market_total": 42.75,
-  "logged_at": "2026-11-28T19:12:17.130400+00:00"
+  "market_total": 43.25,
+  "logged_at": "2026-11-28T22:39:49.905178+00:00"
  },
  "401858538": {
   "id": 401858538,
@@ -572,12 +572,12 @@
   "season_type": "regular",
   "notes": null,
   "pick": "Indiana",
-  "home_win_prob": 92.0,
-  "spread_home": -21.0,
+  "home_win_prob": 92.3,
+  "spread_home": -21.5,
   "total": 53.0,
   "market_spread_home": -23.5,
-  "market_total": 52.5,
-  "logged_at": "2026-11-28T19:12:17.130400+00:00"
+  "market_total": 52.75,
+  "logged_at": "2026-11-28T22:39:49.905178+00:00"
  },
  "401856757": {
   "id": 401856757,
@@ -592,12 +592,12 @@
   "season_type": "regular",
   "notes": null,
   "pick": "Alabama",
-  "home_win_prob": 85.8,
-  "spread_home": -16.0,
+  "home_win_prob": 83.4,
+  "spread_home": -14.5,
   "total": 53.0,
-  "market_spread_home": -14.25,
-  "market_total": 51.75,
-  "logged_at": "2026-11-28T19:12:17.130400+00:00"
+  "market_spread_home": -14.0,
+  "market_total": 52.75,
+  "logged_at": "2026-11-28T22:39:49.905178+00:00"
  },
  "401858315": {
   "id": 401858315,
@@ -612,12 +612,12 @@
   "season_type": "regular",
   "notes": null,
   "pick": "Pittsburgh",
-  "home_win_prob": 21.1,
+  "home_win_prob": 20.8,
   "spread_home": 12.0,
-  "total": 50.0,
-  "market_spread_home": 9.5,
+  "total": 49.5,
+  "market_spread_home": 9.25,
   "market_total": 47.5,
-  "logged_at": "2026-11-28T19:12:17.130400+00:00"
+  "logged_at": "2026-11-28T22:39:49.905178+00:00"
  },
  "401858541": {
   "id": 401858541,
@@ -632,12 +632,12 @@
   "season_type": "regular",
   "notes": null,
   "pick": "Oregon",
-  "home_win_prob": 81.6,
+  "home_win_prob": 81.2,
   "spread_home": -13.5,
-  "total": 50.5,
+  "total": 50.0,
   "market_spread_home": -13.5,
-  "market_total": 51.5,
-  "logged_at": "2026-11-28T19:12:17.130400+00:00"
+  "market_total": 51.25,
+  "logged_at": "2026-11-28T22:39:49.905178+00:00"
  },
  "401856873": {
   "id": 401856873,
@@ -652,12 +652,12 @@
   "season_type": "regular",
   "notes": null,
   "pick": "Arizona",
-  "home_win_prob": 73.9,
-  "spread_home": -9.5,
-  "total": 53.5,
-  "market_spread_home": -9.25,
-  "market_total": 53.5,
-  "logged_at": "2026-11-28T19:12:17.130400+00:00"
+  "home_win_prob": 76.2,
+  "spread_home": -10.5,
+  "total": 53.0,
+  "market_spread_home": -9.5,
+  "market_total": 52.25,
+  "logged_at": "2026-11-28T22:39:49.905178+00:00"
  },
  "401856874": {
   "id": 401856874,
@@ -672,12 +672,12 @@
   "season_type": "regular",
   "notes": null,
   "pick": "Houston",
-  "home_win_prob": 58.6,
+  "home_win_prob": 58.9,
   "spread_home": -3.5,
   "total": 56.0,
   "market_spread_home": -3.25,
   "market_total": 56.5,
-  "logged_at": "2026-11-28T19:12:17.130400+00:00"
+  "logged_at": "2026-11-28T22:39:49.905178+00:00"
  },
  "401858318": {
   "id": 401858318,
@@ -692,12 +692,12 @@
   "season_type": "regular",
   "notes": "ACC Championship",
   "pick": "Wake Forest",
-  "home_win_prob": 48.4,
-  "spread_home": 0.5,
-  "total": 53.5,
+  "home_win_prob": 43.3,
+  "spread_home": 2.5,
+  "total": 54.0,
   "market_spread_home": -2.5,
   "market_total": 57.5,
-  "logged_at": "2026-11-28T19:12:17.130400+00:00"
+  "logged_at": "2026-11-28T22:39:49.905178+00:00"
  },
  "401869533": {
   "id": 401869533,
@@ -712,11 +712,11 @@
   "season_type": "regular",
   "notes": "Edward Jones Big 12 Championship",
   "pick": "Utah",
-  "home_win_prob": 55.1,
-  "spread_home": -2.0,
-  "total": 59.0,
+  "home_win_prob": 57.1,
+  "spread_home": -2.5,
+  "total": 61.0,
   "market_spread_home": -2.5,
-  "market_total": 59.5,
-  "logged_at": "2026-11-28T19:12:17.130400+00:00"
+  "market_total": 60.5,
+  "logged_at": "2026-11-28T22:39:49.905178+00:00"
  }
 }
