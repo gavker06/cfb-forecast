@@ -692,12 +692,12 @@
   "season_type": "regular",
   "notes": "ACC Championship",
   "pick": "Wake Forest",
-  "home_win_prob": 43.3,
+  "home_win_prob": 42.7,
   "spread_home": 2.5,
-  "total": 54.0,
-  "market_spread_home": -2.5,
+  "total": 54.5,
+  "market_spread_home": -3.0,
   "market_total": 57.5,
-  "logged_at": "2026-11-28T22:39:49.905178+00:00"
+  "logged_at": "2026-11-29T03:26:40.060566+00:00"
  },
  "401869533": {
   "id": 401869533,
@@ -712,11 +712,11 @@
   "season_type": "regular",
   "notes": "Edward Jones Big 12 Championship",
   "pick": "Utah",
-  "home_win_prob": 57.1,
+  "home_win_prob": 56.0,
   "spread_home": -2.5,
-  "total": 61.0,
+  "total": 60.0,
   "market_spread_home": -2.5,
   "market_total": 60.5,
-  "logged_at": "2026-11-28T22:39:49.905178+00:00"
+  "logged_at": "2026-11-29T03:26:40.060566+00:00"
  }
 }
