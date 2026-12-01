@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T19:37:34.745142+00:00",
+ "generated_at": "2026-12-01T00:29:00.749198+00:00",
  "season": 2026,
  "games": [
   {
@@ -17,9 +17,9 @@
    "pick": "Utah",
    "home_win_prob": 56.5,
    "spread_home": -2.5,
-   "total": 60.0,
+   "total": 60.5,
    "market_spread_home": -2.5,
-   "market_total": 60.75
+   "market_total": 61.5
   },
   {
    "id": 401858318,
@@ -34,10 +34,10 @@
    "season_type": "regular",
    "notes": "ACC Championship",
    "pick": "Wake Forest",
-   "home_win_prob": 44.5,
-   "spread_home": 2.0,
+   "home_win_prob": 49.4,
+   "spread_home": 0.0,
    "total": 56.5,
-   "market_spread_home": -3.0,
+   "market_spread_home": -3.5,
    "market_total": 58.5
   },
   {
@@ -55,8 +55,8 @@
    "pick": "Georgia",
    "home_win_prob": 76.3,
    "spread_home": -10.5,
-   "total": 43.5,
-   "market_spread_home": -9.25,
+   "total": 44.5,
+   "market_spread_home": -9.75,
    "market_total": 44.5
   },
   {
@@ -74,9 +74,9 @@
    "pick": "Indiana",
    "home_win_prob": 17.8,
    "spread_home": 14.0,
-   "total": 41.5,
+   "total": 40.0,
    "market_spread_home": 14.0,
-   "market_total": 39.5
+   "market_total": 38.25
   }
  ]
 }
