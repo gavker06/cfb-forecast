@@ -692,12 +692,12 @@
   "season_type": "regular",
   "notes": "ACC Championship",
   "pick": "Wake Forest",
-  "home_win_prob": 49.4,
-  "spread_home": 0.0,
+  "home_win_prob": 44.5,
+  "spread_home": 2.0,
   "total": 54.5,
-  "market_spread_home": -3.5,
+  "market_spread_home": -3.0,
   "market_total": 56.75,
-  "logged_at": "2026-12-02T09:35:09.870773+00:00"
+  "logged_at": "2026-12-03T13:57:51.237617+00:00"
  },
  "401869533": {
   "id": 401869533,
@@ -717,7 +717,7 @@
   "total": 60.5,
   "market_spread_home": -2.5,
   "market_total": 61.5,
-  "logged_at": "2026-12-02T09:35:09.870773+00:00"
+  "logged_at": "2026-12-03T13:57:51.237617+00:00"
  },
  "401869545": {
   "id": 401869545,
@@ -735,9 +735,9 @@
   "home_win_prob": 75.9,
   "spread_home": -10.5,
   "total": 43.5,
-  "market_spread_home": -9.0,
-  "market_total": 44.25,
-  "logged_at": "2026-12-02T09:35:09.870773+00:00"
+  "market_spread_home": -8.5,
+  "market_total": 43.75,
+  "logged_at": "2026-12-03T13:57:51.237617+00:00"
  },
  "401869534": {
   "id": 401869534,
@@ -751,12 +751,12 @@
   "neutral": true,
   "season_type": "regular",
   "notes": "Big Ten Championship",
-  "pick": "UCLA",
-  "home_win_prob": 19.1,
-  "spread_home": 13.0,
+  "pick": "Indiana",
+  "home_win_prob": 54.6,
+  "spread_home": -1.5,
   "total": 40.5,
-  "market_spread_home": 14.0,
+  "market_spread_home": 0.0,
   "market_total": 38.25,
-  "logged_at": "2026-12-02T09:35:09.870773+00:00"
+  "logged_at": "2026-12-03T13:57:51.237617+00:00"
  }
 }

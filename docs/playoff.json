@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T09:35:10.654063+00:00",
+ "generated_at": "2026-12-03T13:57:51.903198+00:00",
  "season": 2026,
  "n_sims": 10000,
  "assumptions": [
@@ -23,9 +23,9 @@
    "p_playoff": 1.0,
    "p_bye": 1.0,
    "p_quarterfinal": 1.0,
-   "p_semifinal": 0.709,
-   "p_final": 0.489,
-   "p_champion": 0.322,
+   "p_semifinal": 0.713,
+   "p_final": 0.491,
+   "p_champion": 0.323,
    "avg_seed": 1.4
   },
   {
@@ -38,9 +38,9 @@
    "p_playoff": 1.0,
    "p_bye": 1.0,
    "p_quarterfinal": 1.0,
-   "p_semifinal": 0.676,
-   "p_final": 0.414,
-   "p_champion": 0.217,
+   "p_semifinal": 0.67,
+   "p_final": 0.411,
+   "p_champion": 0.215,
    "avg_seed": 2.3
   },
   {
@@ -53,9 +53,9 @@
    "p_playoff": 1.0,
    "p_bye": 1.0,
    "p_quarterfinal": 1.0,
-   "p_semifinal": 0.577,
-   "p_final": 0.26,
-   "p_champion": 0.116,
+   "p_semifinal": 0.571,
+   "p_final": 0.256,
+   "p_champion": 0.114,
    "avg_seed": 2.3
   },
   {
@@ -64,14 +64,14 @@
    "rating": 15.3,
    "record": "11-1",
    "p_title_game": 1.0,
-   "p_conf_champ": 0.492,
+   "p_conf_champ": 0.45,
    "p_playoff": 1.0,
-   "p_bye": 0.492,
-   "p_quarterfinal": 0.912,
-   "p_semifinal": 0.507,
-   "p_final": 0.215,
-   "p_champion": 0.1,
-   "avg_seed": 4.7
+   "p_bye": 0.45,
+   "p_quarterfinal": 0.883,
+   "p_semifinal": 0.481,
+   "p_final": 0.203,
+   "p_champion": 0.095,
+   "avg_seed": 4.8
   },
   {
    "team": "Wake Forest",
@@ -79,14 +79,29 @@
    "rating": 13.9,
    "record": "11-1",
    "p_title_game": 1.0,
-   "p_conf_champ": 0.508,
+   "p_conf_champ": 0.55,
    "p_playoff": 1.0,
-   "p_bye": 0.508,
-   "p_quarterfinal": 0.9,
-   "p_semifinal": 0.419,
-   "p_final": 0.161,
-   "p_champion": 0.064,
-   "avg_seed": 4.8
+   "p_bye": 0.55,
+   "p_quarterfinal": 0.896,
+   "p_semifinal": 0.407,
+   "p_final": 0.158,
+   "p_champion": 0.062,
+   "avg_seed": 4.9
+  },
+  {
+   "team": "Indiana",
+   "conf": "Big Ten",
+   "rating": 15.2,
+   "record": "10-2",
+   "p_title_game": 1.0,
+   "p_conf_champ": 0.538,
+   "p_playoff": 1.0,
+   "p_bye": 0.0,
+   "p_quarterfinal": 0.599,
+   "p_semifinal": 0.242,
+   "p_final": 0.119,
+   "p_champion": 0.055,
+   "avg_seed": 7.5
   },
   {
    "team": "Texas Tech",
@@ -97,26 +112,11 @@
    "p_conf_champ": 0.435,
    "p_playoff": 1.0,
    "p_bye": 0.0,
-   "p_quarterfinal": 0.766,
-   "p_semifinal": 0.339,
-   "p_final": 0.129,
-   "p_champion": 0.049,
-   "avg_seed": 6.4
-  },
-  {
-   "team": "Indiana",
-   "conf": "Big Ten",
-   "rating": 15.2,
-   "record": "10-2",
-   "p_title_game": 1.0,
-   "p_conf_champ": 0.204,
-   "p_playoff": 1.0,
-   "p_bye": 0.0,
-   "p_quarterfinal": 0.488,
-   "p_semifinal": 0.178,
-   "p_final": 0.09,
-   "p_champion": 0.043,
-   "avg_seed": 8.6
+   "p_quarterfinal": 0.701,
+   "p_semifinal": 0.3,
+   "p_final": 0.117,
+   "p_champion": 0.046,
+   "avg_seed": 6.6
   },
   {
    "team": "Iowa",
@@ -127,11 +127,11 @@
    "p_conf_champ": 0.0,
    "p_playoff": 1.0,
    "p_bye": 0.0,
-   "p_quarterfinal": 0.729,
-   "p_semifinal": 0.25,
-   "p_final": 0.115,
-   "p_champion": 0.043,
-   "avg_seed": 6.6
+   "p_quarterfinal": 0.714,
+   "p_semifinal": 0.251,
+   "p_final": 0.111,
+   "p_champion": 0.04,
+   "avg_seed": 7.0
   },
   {
    "team": "Tennessee",
@@ -142,11 +142,11 @@
    "p_conf_champ": 0.0,
    "p_playoff": 1.0,
    "p_bye": 0.0,
-   "p_quarterfinal": 0.491,
-   "p_semifinal": 0.143,
-   "p_final": 0.063,
-   "p_champion": 0.025,
-   "avg_seed": 8.5
+   "p_quarterfinal": 0.438,
+   "p_semifinal": 0.123,
+   "p_final": 0.054,
+   "p_champion": 0.024,
+   "avg_seed": 8.8
   },
   {
    "team": "Liberty",
@@ -157,11 +157,11 @@
    "p_conf_champ": 0.808,
    "p_playoff": 1.0,
    "p_bye": 0.0,
-   "p_quarterfinal": 0.208,
+   "p_quarterfinal": 0.203,
    "p_semifinal": 0.047,
-   "p_final": 0.012,
+   "p_final": 0.011,
    "p_champion": 0.003,
-   "avg_seed": 10.4
+   "avg_seed": 10.5
   },
   {
    "team": "BYU",
@@ -170,28 +170,13 @@
    "record": "10-2",
    "p_title_game": 0.0,
    "p_conf_champ": 0.0,
-   "p_playoff": 0.803,
+   "p_playoff": 0.886,
    "p_bye": 0.0,
-   "p_quarterfinal": 0.213,
-   "p_semifinal": 0.061,
-   "p_final": 0.019,
-   "p_champion": 0.005,
-   "avg_seed": 10.9
-  },
-  {
-   "team": "UCLA",
-   "conf": "Big Ten",
-   "rating": 5.2,
-   "record": "10-2",
-   "p_title_game": 1.0,
-   "p_conf_champ": 0.796,
-   "p_playoff": 0.796,
-   "p_bye": 0.0,
-   "p_quarterfinal": 0.095,
-   "p_semifinal": 0.02,
-   "p_final": 0.003,
-   "p_champion": 0.0,
-   "avg_seed": 12.0
+   "p_quarterfinal": 0.227,
+   "p_semifinal": 0.066,
+   "p_final": 0.021,
+   "p_champion": 0.006,
+   "avg_seed": 11.0
   },
   {
    "team": "Texas",
@@ -200,13 +185,28 @@
    "record": "10-2",
    "p_title_game": 1.0,
    "p_conf_champ": 0.248,
-   "p_playoff": 0.401,
+   "p_playoff": 0.652,
    "p_bye": 0.0,
-   "p_quarterfinal": 0.197,
-   "p_semifinal": 0.074,
-   "p_final": 0.029,
-   "p_champion": 0.012,
-   "avg_seed": 9.2
+   "p_quarterfinal": 0.283,
+   "p_semifinal": 0.116,
+   "p_final": 0.045,
+   "p_champion": 0.018,
+   "avg_seed": 10.4
+  },
+  {
+   "team": "UCLA",
+   "conf": "Big Ten",
+   "rating": 5.2,
+   "record": "10-2",
+   "p_title_game": 1.0,
+   "p_conf_champ": 0.462,
+   "p_playoff": 0.462,
+   "p_bye": 0.0,
+   "p_quarterfinal": 0.055,
+   "p_semifinal": 0.013,
+   "p_final": 0.002,
+   "p_champion": 0.0,
+   "avg_seed": 12.0
   },
   {
    "team": "Alabama State",
@@ -259,7 +259,7 @@
    "rating": 8.8,
    "record": "10-2",
    "p_title_game": 1.0,
-   "p_conf_champ": 0.886,
+   "p_conf_champ": 0.896,
    "p_playoff": 0.0,
    "p_bye": 0.0,
    "p_quarterfinal": 0.0,
@@ -349,7 +349,7 @@
    "rating": 7.7,
    "record": "8-4",
    "p_title_game": 1.0,
-   "p_conf_champ": 0.559,
+   "p_conf_champ": 0.576,
    "p_playoff": 0.0,
    "p_bye": 0.0,
    "p_quarterfinal": 0.0,
@@ -469,7 +469,7 @@
    "rating": 5.0,
    "record": "9-3",
    "p_title_game": 1.0,
-   "p_conf_champ": 0.441,
+   "p_conf_champ": 0.424,
    "p_playoff": 0.0,
    "p_bye": 0.0,
    "p_quarterfinal": 0.0,
@@ -574,7 +574,7 @@
    "rating": 0.2,
    "record": "6-6",
    "p_title_game": 1.0,
-   "p_conf_champ": 0.114,
+   "p_conf_champ": 0.104,
    "p_playoff": 0.0,
    "p_bye": 0.0,
    "p_quarterfinal": 0.0,
@@ -652,28 +652,28 @@
   },
   {
    "seed": 8,
-   "team": "Tennessee",
-   "p_make": 1.0
-  },
-  {
-   "seed": 9,
    "team": "Indiana",
    "p_make": 1.0
   },
   {
+   "seed": 9,
+   "team": "Tennessee",
+   "p_make": 1.0
+  },
+  {
    "seed": 10,
+   "team": "Texas",
+   "p_make": 0.652
+  },
+  {
+   "seed": 11,
    "team": "Liberty",
    "p_make": 1.0
   },
   {
-   "seed": 11,
-   "team": "BYU",
-   "p_make": 0.803
-  },
-  {
    "seed": 12,
-   "team": "UCLA",
-   "p_make": 0.796
+   "team": "BYU",
+   "p_make": 0.886
   }
  ],
  "bracket": {
@@ -687,10 +687,10 @@
        "seed": 5
       },
       "b": {
-       "team": "UCLA",
+       "team": "BYU",
        "seed": 12
       },
-      "p_a": 0.877,
+      "p_a": 0.735,
       "winner": "Wake Forest",
       "host": "Wake Forest"
      },
@@ -700,10 +700,10 @@
        "seed": 6
       },
       "b": {
-       "team": "BYU",
+       "team": "Liberty",
        "seed": 11
       },
-      "p_a": 0.725,
+      "p_a": 0.788,
       "winner": "Texas Tech",
       "host": "Texas Tech"
      },
@@ -713,25 +713,25 @@
        "seed": 7
       },
       "b": {
-       "team": "Liberty",
+       "team": "Texas",
        "seed": 10
       },
-      "p_a": 0.795,
+      "p_a": 0.642,
       "winner": "Iowa",
       "host": "Iowa"
      },
      {
       "a": {
-       "team": "Tennessee",
+       "team": "Indiana",
        "seed": 8
       },
       "b": {
-       "team": "Indiana",
+       "team": "Tennessee",
        "seed": 9
       },
-      "p_a": 0.574,
-      "winner": "Tennessee",
-      "host": "Tennessee"
+      "p_a": 0.697,
+      "winner": "Indiana",
+      "host": "Indiana"
      }
     ]
    },
@@ -744,10 +744,10 @@
        "seed": 1
       },
       "b": {
-       "team": "Tennessee",
+       "team": "Indiana",
        "seed": 8
       },
-      "p_a": 0.726,
+      "p_a": 0.669,
       "winner": "Georgia",
       "host": null
      },
