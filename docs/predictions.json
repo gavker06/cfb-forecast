@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T13:57:51.237617+00:00",
+ "generated_at": "2026-12-04T19:57:59.703052+00:00",
  "season": 2026,
  "games": [
   {
@@ -15,11 +15,11 @@
    "season_type": "regular",
    "notes": "Edward Jones Big 12 Championship",
    "pick": "Utah",
-   "home_win_prob": 56.5,
-   "spread_home": -2.5,
+   "home_win_prob": 55.7,
+   "spread_home": -2.0,
    "total": 60.5,
-   "market_spread_home": -2.5,
-   "market_total": 61.5
+   "market_spread_home": -1.5,
+   "market_total": 62.25
   },
   {
    "id": 401858318,
@@ -38,7 +38,7 @@
    "spread_home": 2.0,
    "total": 54.5,
    "market_spread_home": -3.0,
-   "market_total": 56.75
+   "market_total": 57.25
   },
   {
    "id": 401869545,
@@ -53,10 +53,10 @@
    "season_type": "regular",
    "notes": "SEC Championship",
    "pick": "Georgia",
-   "home_win_prob": 75.9,
-   "spread_home": -10.5,
+   "home_win_prob": 74.1,
+   "spread_home": -9.5,
    "total": 43.5,
-   "market_spread_home": -8.5,
+   "market_spread_home": -7.75,
    "market_total": 43.75
   },
   {
@@ -72,10 +72,10 @@
    "season_type": "regular",
    "notes": "Big Ten Championship",
    "pick": "Indiana",
-   "home_win_prob": 54.6,
-   "spread_home": -1.5,
-   "total": 40.5,
-   "market_spread_home": 0.0,
+   "home_win_prob": 85.6,
+   "spread_home": -16.0,
+   "total": 39.0,
+   "market_spread_home": -13.75,
    "market_total": 38.25
   }
  ]
