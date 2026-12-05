@@ -1,24 +1,39 @@
 {
- "generated_at": "2026-12-05T19:37:14.249238+00:00",
+ "generated_at": "2026-12-05T22:54:38.445666+00:00",
  "season": 2026,
  "summary": {
-  "games": 35,
+  "games": 36,
   "straight_up": {
-   "wins": 25,
+   "wins": 26,
    "losses": 8
   },
   "vs_spread": {
-   "wins": 11,
+   "wins": 12,
    "losses": 21
   },
   "over_under": {
    "wins": 17,
-   "losses": 18
+   "losses": 19
   },
-  "margin_mae_model": 12.4,
-  "margin_mae_market": 11.864285714285714
+  "margin_mae_model": 12.083333333333334,
+  "margin_mae_market": 11.70138888888889
  },
  "recent": [
+  {
+   "id": 401858318,
+   "date": "2026-12-05T17:00:00+00:00",
+   "home": "Miami",
+   "away": "Wake Forest",
+   "home_pts": 31,
+   "away_pts": 34,
+   "pred_margin": -2.0,
+   "pred_total": 54.5,
+   "market_spread_home": -3.0,
+   "market_total": 57.25,
+   "su": true,
+   "ats": true,
+   "ou": false
+  },
   {
    "id": 401869533,
    "date": "2026-12-05T01:00:00+00:00",
