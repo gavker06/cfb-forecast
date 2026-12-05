@@ -1,24 +1,39 @@
 {
- "generated_at": "2026-12-04T19:57:59.703052+00:00",
+ "generated_at": "2026-12-05T19:37:14.249238+00:00",
  "season": 2026,
  "summary": {
-  "games": 34,
+  "games": 35,
   "straight_up": {
-   "wins": 24,
+   "wins": 25,
    "losses": 8
   },
   "vs_spread": {
    "wins": 11,
-   "losses": 20
+   "losses": 21
   },
   "over_under": {
    "wins": 17,
-   "losses": 17
+   "losses": 18
   },
-  "margin_mae_model": 12.735294117647058,
-  "margin_mae_market": 12.198529411764707
+  "margin_mae_model": 12.4,
+  "margin_mae_market": 11.864285714285714
  },
  "recent": [
+  {
+   "id": 401869533,
+   "date": "2026-12-05T01:00:00+00:00",
+   "home": "Utah",
+   "away": "Texas Tech",
+   "home_pts": 34,
+   "away_pts": 33,
+   "pred_margin": 2.0,
+   "pred_total": 60.5,
+   "market_spread_home": -1.5,
+   "market_total": 62.25,
+   "su": true,
+   "ats": false,
+   "ou": false
+  },
   {
    "id": 401856874,
    "date": "2026-11-29T02:30:00+00:00",

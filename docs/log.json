@@ -732,12 +732,12 @@
   "season_type": "regular",
   "notes": "SEC Championship",
   "pick": "Georgia",
-  "home_win_prob": 74.1,
+  "home_win_prob": 74.2,
   "spread_home": -9.5,
-  "total": 43.5,
+  "total": 44.0,
   "market_spread_home": -7.75,
   "market_total": 43.75,
-  "logged_at": "2026-12-04T19:57:59.703052+00:00"
+  "logged_at": "2026-12-05T19:37:14.249238+00:00"
  },
  "401869534": {
   "id": 401869534,
@@ -752,11 +752,11 @@
   "season_type": "regular",
   "notes": "Big Ten Championship",
   "pick": "Indiana",
-  "home_win_prob": 85.6,
-  "spread_home": -16.0,
-  "total": 39.0,
-  "market_spread_home": -13.75,
-  "market_total": 38.25,
-  "logged_at": "2026-12-04T19:57:59.703052+00:00"
+  "home_win_prob": 88.8,
+  "spread_home": -18.0,
+  "total": 39.5,
+  "market_spread_home": -14.25,
+  "market_total": 39.75,
+  "logged_at": "2026-12-05T19:37:14.249238+00:00"
  }
 }
