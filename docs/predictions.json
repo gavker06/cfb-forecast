@@ -1,25 +1,5 @@
 {
- "generated_at": "2026-12-06T03:40:34.461726+00:00",
+ "generated_at": "2026-12-06T12:45:07.112868+00:00",
  "season": 2026,
- "games": [
-  {
-   "id": 401869534,
-   "season": 2026,
-   "week": 14,
-   "date": "2026-12-06T01:00:00+00:00",
-   "home": "Indiana",
-   "away": "UCLA",
-   "home_conf": "Big Ten",
-   "away_conf": "Big Ten",
-   "neutral": true,
-   "season_type": "regular",
-   "notes": "Big Ten Championship",
-   "pick": "Indiana",
-   "home_win_prob": 85.3,
-   "spread_home": -15.5,
-   "total": 44.0,
-   "market_spread_home": -14.0,
-   "market_total": 40.75
-  }
- ]
+ "games": []
 }

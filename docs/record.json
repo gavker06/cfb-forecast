@@ -1,24 +1,39 @@
 {
- "generated_at": "2026-12-06T03:40:34.461726+00:00",
+ "generated_at": "2026-12-06T12:45:07.112868+00:00",
  "season": 2026,
  "summary": {
-  "games": 37,
+  "games": 38,
   "straight_up": {
-   "wins": 27,
+   "wins": 28,
    "losses": 8
   },
   "vs_spread": {
    "wins": 13,
-   "losses": 21
+   "losses": 22
   },
   "over_under": {
-   "wins": 18,
+   "wins": 19,
    "losses": 19
   },
-  "margin_mae_model": 11.95945945945946,
-  "margin_mae_market": 11.635135135135135
+  "margin_mae_model": 11.828947368421053,
+  "margin_mae_market": 11.44078947368421
  },
  "recent": [
+  {
+   "id": 401869534,
+   "date": "2026-12-06T01:00:00+00:00",
+   "home": "Indiana",
+   "away": "UCLA",
+   "home_pts": 31,
+   "away_pts": 21,
+   "pred_margin": 17.0,
+   "pred_total": 43.5,
+   "market_spread_home": -14.25,
+   "market_total": 40.75,
+   "su": true,
+   "ats": false,
+   "ou": true
+  },
   {
    "id": 401869545,
    "date": "2026-12-05T21:00:00+00:00",
