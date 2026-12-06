@@ -1,24 +1,39 @@
 {
- "generated_at": "2026-12-05T22:54:38.445666+00:00",
+ "generated_at": "2026-12-06T03:40:34.461726+00:00",
  "season": 2026,
  "summary": {
-  "games": 36,
+  "games": 37,
   "straight_up": {
-   "wins": 26,
+   "wins": 27,
    "losses": 8
   },
   "vs_spread": {
-   "wins": 12,
+   "wins": 13,
    "losses": 21
   },
   "over_under": {
-   "wins": 17,
+   "wins": 18,
    "losses": 19
   },
-  "margin_mae_model": 12.083333333333334,
-  "margin_mae_market": 11.70138888888889
+  "margin_mae_model": 11.95945945945946,
+  "margin_mae_market": 11.635135135135135
  },
  "recent": [
+  {
+   "id": 401869545,
+   "date": "2026-12-05T21:00:00+00:00",
+   "home": "Georgia",
+   "away": "Texas",
+   "home_pts": 34,
+   "away_pts": 17,
+   "pred_margin": 9.5,
+   "pred_total": 44.0,
+   "market_spread_home": -7.75,
+   "market_total": 43.75,
+   "su": true,
+   "ats": true,
+   "ou": true
+  },
   {
    "id": 401858318,
    "date": "2026-12-05T17:00:00+00:00",
