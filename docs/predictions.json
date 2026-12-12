@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T04:52:21.348883+00:00",
+ "generated_at": "2026-12-12T04:39:13.088358+00:00",
  "season": 2026,
  "games": [
   {
@@ -37,7 +37,7 @@
    "home_win_prob": 52.8,
    "spread_home": -1.0,
    "total": 43.5,
-   "market_spread_home": -1.25,
+   "market_spread_home": -1.5,
    "market_total": 43.75
   },
   {
@@ -150,8 +150,8 @@
    "pick": "Northwestern",
    "home_win_prob": 50.4,
    "spread_home": 0.0,
-   "total": 44.5,
-   "market_spread_home": -0.25,
+   "total": 44.0,
+   "market_spread_home": -1.5,
    "market_total": 42.5
   },
   {
@@ -167,10 +167,10 @@
    "season_type": "postseason",
    "notes": "Wasabi Fenway Bowl",
    "pick": "James Madison",
-   "home_win_prob": 41.5,
-   "spread_home": 3.0,
+   "home_win_prob": 40.7,
+   "spread_home": 3.5,
    "total": 51.5,
-   "market_spread_home": 3.0,
+   "market_spread_home": 3.5,
    "market_total": 51.5
   },
   {
@@ -186,11 +186,11 @@
    "season_type": "postseason",
    "notes": "Duke's Mayo Bowl",
    "pick": "North Carolina",
-   "home_win_prob": 63.9,
-   "spread_home": -5.5,
-   "total": 49.0,
-   "market_spread_home": -6.25,
-   "market_total": 48.25
+   "home_win_prob": 70.3,
+   "spread_home": -8.0,
+   "total": 48.0,
+   "market_spread_home": -6.5,
+   "market_total": 47.75
   },
   {
    "id": 401874422,
@@ -265,7 +265,7 @@
    "home_win_prob": 79.7,
    "spread_home": -12.5,
    "total": 47.0,
-   "market_spread_home": -11.5,
+   "market_spread_home": -12.0,
    "market_total": 45.5
   },
   {
@@ -281,10 +281,10 @@
    "season_type": "postseason",
    "notes": "Pop-Tarts Bowl",
    "pick": "Clemson",
-   "home_win_prob": 56.4,
-   "spread_home": -2.5,
+   "home_win_prob": 57.5,
+   "spread_home": -3.0,
    "total": 51.0,
-   "market_spread_home": 0.25,
+   "market_spread_home": -1.25,
    "market_total": 51.75
   },
   {
@@ -322,7 +322,7 @@
    "home_win_prob": 74.4,
    "spread_home": -10.0,
    "total": 49.0,
-   "market_spread_home": -7.25,
+   "market_spread_home": -7.5,
    "market_total": 49.75
   },
   {
@@ -379,7 +379,7 @@
    "home_win_prob": 60.7,
    "spread_home": -4.0,
    "total": 49.5,
-   "market_spread_home": -4.75,
+   "market_spread_home": -4.5,
    "market_total": 48.75
   },
   {
@@ -395,11 +395,11 @@
    "season_type": "postseason",
    "notes": "Las Vegas Bowl",
    "pick": "Ole Miss",
-   "home_win_prob": 53.5,
-   "spread_home": -1.5,
-   "total": 58.0,
-   "market_spread_home": -1.25,
-   "market_total": 58.5
+   "home_win_prob": 52.2,
+   "spread_home": -1.0,
+   "total": 59.5,
+   "market_spread_home": 1.25,
+   "market_total": 60.5
   },
   {
    "id": 401874431,
@@ -414,10 +414,10 @@
    "season_type": "postseason",
    "notes": "Kinder's Texas Bowl",
    "pick": "Missouri",
-   "home_win_prob": 59.5,
-   "spread_home": -3.5,
+   "home_win_prob": 53.0,
+   "spread_home": -1.0,
    "total": 44.5,
-   "market_spread_home": -3.5,
+   "market_spread_home": -3.0,
    "market_total": 41.75
   },
   {
