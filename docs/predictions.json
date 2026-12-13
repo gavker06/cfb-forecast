@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T03:24:37.794169+00:00",
+ "generated_at": "2026-12-13T06:43:11.949561+00:00",
  "season": 2026,
  "games": [
   {
@@ -18,7 +18,7 @@
    "home_win_prob": 84.5,
    "spread_home": -15.0,
    "total": 56.0,
-   "market_spread_home": -13.5,
+   "market_spread_home": -13.75,
    "market_total": 54.5
   },
   {
@@ -452,10 +452,10 @@
    "season_type": "postseason",
    "notes": "AutoZone Liberty Bowl",
    "pick": "LSU",
-   "home_win_prob": 68.4,
-   "spread_home": -7.0,
+   "home_win_prob": 62.1,
+   "spread_home": -4.5,
    "total": 52.5,
-   "market_spread_home": -6.5,
+   "market_spread_home": -6.25,
    "market_total": 51.75
   }
  ]
