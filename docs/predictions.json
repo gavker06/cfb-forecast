@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T06:43:11.949561+00:00",
+ "generated_at": "2026-12-13T18:38:10.951416+00:00",
  "season": 2026,
  "games": [
   {
@@ -18,7 +18,7 @@
    "home_win_prob": 84.5,
    "spread_home": -15.0,
    "total": 56.0,
-   "market_spread_home": -13.75,
+   "market_spread_home": -14.0,
    "market_total": 54.5
   },
   {
@@ -38,7 +38,7 @@
    "spread_home": -1.0,
    "total": 44.0,
    "market_spread_home": -1.5,
-   "market_total": 43.75
+   "market_total": 44.25
   },
   {
    "id": 401874296,
@@ -72,11 +72,11 @@
    "season_type": "postseason",
    "notes": "College Football Playoff First Round Game",
    "pick": "Texas",
-   "home_win_prob": 89.8,
-   "spread_home": -19.0,
-   "total": 52.5,
-   "market_spread_home": -20.5,
-   "market_total": 51.5
+   "home_win_prob": 86.5,
+   "spread_home": -16.5,
+   "total": 52.0,
+   "market_spread_home": -18.75,
+   "market_total": 51.25
   },
   {
    "id": 401874298,
@@ -224,11 +224,11 @@
    "season_type": "postseason",
    "notes": "Freedom Mortgage Military Bowl",
    "pick": "Virginia Tech",
-   "home_win_prob": 58.7,
+   "home_win_prob": 59.4,
    "spread_home": -3.5,
    "total": 50.5,
    "market_spread_home": -3.5,
-   "market_total": 50.5
+   "market_total": 49.5
   },
   {
    "id": 401915453,
@@ -376,11 +376,11 @@
    "season_type": "postseason",
    "notes": "Old El Paso Sun Bowl",
    "pick": "UCLA",
-   "home_win_prob": 60.7,
+   "home_win_prob": 60.6,
    "spread_home": -4.0,
-   "total": 49.5,
+   "total": 51.0,
    "market_spread_home": -4.5,
-   "market_total": 48.75
+   "market_total": 49.25
   },
   {
    "id": 401874430,
