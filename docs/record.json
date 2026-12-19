@@ -1,24 +1,54 @@
 {
- "generated_at": "2026-12-18T16:58:44.654614+00:00",
+ "generated_at": "2026-12-19T16:07:17.386083+00:00",
  "season": 2026,
  "summary": {
-  "games": 38,
+  "games": 40,
   "straight_up": {
-   "wins": 28,
+   "wins": 30,
    "losses": 8
   },
   "vs_spread": {
-   "wins": 13,
-   "losses": 22
+   "wins": 14,
+   "losses": 23
   },
   "over_under": {
-   "wins": 19,
-   "losses": 19
+   "wins": 20,
+   "losses": 20
   },
-  "margin_mae_model": 11.828947368421053,
-  "margin_mae_market": 11.44078947368421
+  "margin_mae_model": 11.6625,
+  "margin_mae_market": 11.28125
  },
  "recent": [
+  {
+   "id": 401874295,
+   "date": "2026-12-19T01:00:00+00:00",
+   "home": "BYU",
+   "away": "Indiana",
+   "home_pts": 31,
+   "away_pts": 21,
+   "pred_margin": 0.5,
+   "pred_total": 44.0,
+   "market_spread_home": 1.25,
+   "market_total": 44.5,
+   "su": true,
+   "ats": true,
+   "ou": false
+  },
+  {
+   "id": 401874406,
+   "date": "2026-12-18T19:30:00+00:00",
+   "home": "Alabama",
+   "away": "Cincinnati",
+   "home_pts": 37,
+   "away_pts": 27,
+   "pred_margin": 17.5,
+   "pred_total": 57.0,
+   "market_spread_home": -15.25,
+   "market_total": 55.25,
+   "su": true,
+   "ats": false,
+   "ou": true
+  },
   {
    "id": 401869534,
    "date": "2026-12-06T01:00:00+00:00",
