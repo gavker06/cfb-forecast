@@ -1,24 +1,39 @@
 {
- "generated_at": "2026-12-20T01:38:06.026005+00:00",
+ "generated_at": "2026-12-20T09:49:36.396333+00:00",
  "season": 2026,
  "summary": {
-  "games": 42,
+  "games": 43,
   "straight_up": {
-   "wins": 31,
+   "wins": 32,
    "losses": 9
   },
   "vs_spread": {
    "wins": 14,
-   "losses": 25
+   "losses": 26
   },
   "over_under": {
    "wins": 21,
-   "losses": 21
+   "losses": 22
   },
-  "margin_mae_model": 11.452380952380953,
-  "margin_mae_market": 11.023809523809524
+  "margin_mae_model": 11.348837209302326,
+  "margin_mae_market": 10.901162790697674
  },
  "recent": [
+  {
+   "id": 401874298,
+   "date": "2026-12-20T00:30:00+00:00",
+   "home": "Miami",
+   "away": "Texas Tech",
+   "home_pts": 35,
+   "away_pts": 33,
+   "pred_margin": 9.0,
+   "pred_total": 59.5,
+   "market_spread_home": -7.75,
+   "market_total": 61.5,
+   "su": true,
+   "ats": false,
+   "ou": false
+  },
   {
    "id": 401874297,
    "date": "2026-12-19T20:30:00+00:00",
@@ -603,21 +618,6 @@
    "su": true,
    "ats": false,
    "ou": false
-  },
-  {
-   "id": 401856762,
-   "date": "2026-11-27T17:00:00+00:00",
-   "home": "Ole Miss",
-   "away": "Mississippi State",
-   "home_pts": 41,
-   "away_pts": 17,
-   "pred_margin": 19.0,
-   "pred_total": 57.5,
-   "market_spread_home": -18.75,
-   "market_total": 56.25,
-   "su": true,
-   "ats": true,
-   "ou": true
   }
  ]
 }
