@@ -1,24 +1,39 @@
 {
- "generated_at": "2026-12-23T18:18:09.772684+00:00",
+ "generated_at": "2026-12-24T17:58:29.709804+00:00",
  "season": 2026,
  "summary": {
-  "games": 44,
+  "games": 45,
   "straight_up": {
    "wins": 33,
-   "losses": 9
+   "losses": 10
   },
   "vs_spread": {
    "wins": 15,
-   "losses": 26
+   "losses": 27
   },
   "over_under": {
    "wins": 22,
-   "losses": 22
+   "losses": 23
   },
-  "margin_mae_model": 11.272727272727273,
-  "margin_mae_market": 10.846590909090908
+  "margin_mae_model": 11.38888888888889,
+  "margin_mae_market": 10.966666666666667
  },
  "recent": [
+  {
+   "id": 401915245,
+   "date": "2026-12-24T00:30:00+00:00",
+   "home": "Oregon State",
+   "away": "Stanford",
+   "home_pts": 35,
+   "away_pts": 50,
+   "pred_margin": 1.5,
+   "pred_total": 61.0,
+   "market_spread_home": -1.25,
+   "market_total": 64.5,
+   "su": false,
+   "ats": false,
+   "ou": false
+  },
   {
    "id": 401874411,
    "date": "2026-12-23T01:30:00+00:00",
@@ -602,21 +617,6 @@
    "market_total": 41.5,
    "su": true,
    "ats": false,
-   "ou": false
-  },
-  {
-   "id": 401858544,
-   "date": "2026-11-28T00:30:00+00:00",
-   "home": "Wisconsin",
-   "away": "Minnesota",
-   "home_pts": 28,
-   "away_pts": 5,
-   "pred_margin": 10.0,
-   "pred_total": 40.0,
-   "market_spread_home": -9.5,
-   "market_total": 37.5,
-   "su": true,
-   "ats": true,
    "ou": false
   }
  ]
