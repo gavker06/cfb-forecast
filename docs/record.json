@@ -1,24 +1,39 @@
 {
- "generated_at": "2026-12-26T17:01:24.845582+00:00",
+ "generated_at": "2026-12-26T20:37:14.247583+00:00",
  "season": 2026,
  "summary": {
-  "games": 45,
+  "games": 46,
   "straight_up": {
-   "wins": 33,
+   "wins": 34,
    "losses": 10
   },
   "vs_spread": {
    "wins": 15,
-   "losses": 27
+   "losses": 28
   },
   "over_under": {
    "wins": 22,
-   "losses": 23
+   "losses": 24
   },
-  "margin_mae_model": 11.38888888888889,
-  "margin_mae_market": 10.966666666666667
+  "margin_mae_model": 11.26086956521739,
+  "margin_mae_market": 10.804347826086957
  },
  "recent": [
+  {
+   "id": 401874417,
+   "date": "2026-12-26T17:00:00+00:00",
+   "home": "Northwestern",
+   "away": "Virginia",
+   "home_pts": 20,
+   "away_pts": 14,
+   "pred_margin": 0.5,
+   "pred_total": 44.5,
+   "market_spread_home": -2.5,
+   "market_total": 42.25,
+   "su": true,
+   "ats": false,
+   "ou": false
+  },
   {
    "id": 401915245,
    "date": "2026-12-24T00:30:00+00:00",
@@ -602,21 +617,6 @@
    "market_total": 65.25,
    "su": true,
    "ats": true,
-   "ou": false
-  },
-  {
-   "id": 401856756,
-   "date": "2026-11-28T00:30:00+00:00",
-   "home": "Texas A&M",
-   "away": "Texas",
-   "home_pts": 6,
-   "away_pts": 16,
-   "pred_margin": -11.0,
-   "pred_total": 44.0,
-   "market_spread_home": 10.75,
-   "market_total": 41.5,
-   "su": true,
-   "ats": false,
    "ou": false
   }
  ]
