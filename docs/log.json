@@ -992,12 +992,12 @@
   "season_type": "postseason",
   "notes": "Freedom Mortgage Military Bowl",
   "pick": "Army",
-  "home_win_prob": 49.7,
-  "spread_home": 0.0,
-  "total": 47.5,
-  "market_spread_home": -1.25,
-  "market_total": 45.5,
-  "logged_at": "2026-12-27T10:48:33.917484+00:00"
+  "home_win_prob": 42.6,
+  "spread_home": 3.0,
+  "total": 44.5,
+  "market_spread_home": 2.5,
+  "market_total": 44.5,
+  "logged_at": "2026-12-27T17:33:18.979357+00:00"
  },
  "401915453": {
   "id": 401915453,
@@ -1017,7 +1017,7 @@
   "total": 50.0,
   "market_spread_home": -7.0,
   "market_total": 51.5,
-  "logged_at": "2026-12-27T10:48:33.917484+00:00"
+  "logged_at": "2026-12-27T17:33:18.979357+00:00"
  },
  "401874424": {
   "id": 401874424,
@@ -1035,9 +1035,9 @@
   "home_win_prob": 85.6,
   "spread_home": -16.0,
   "total": 49.0,
-  "market_spread_home": -15.0,
+  "market_spread_home": -14.5,
   "market_total": 46.75,
-  "logged_at": "2026-12-27T10:48:33.917484+00:00"
+  "logged_at": "2026-12-27T17:33:18.979357+00:00"
  },
  "401874425": {
   "id": 401874425,
@@ -1057,7 +1057,7 @@
   "total": 50.0,
   "market_spread_home": -2.5,
   "market_total": 51.25,
-  "logged_at": "2026-12-27T10:48:33.917484+00:00"
+  "logged_at": "2026-12-27T17:33:18.979357+00:00"
  },
  "401874426": {
   "id": 401874426,
@@ -1077,7 +1077,7 @@
   "total": 60.5,
   "market_spread_home": -3.25,
   "market_total": 60.5,
-  "logged_at": "2026-12-27T10:48:33.917484+00:00"
+  "logged_at": "2026-12-27T17:33:18.979357+00:00"
  },
  "401874427": {
   "id": 401874427,
@@ -1095,9 +1095,9 @@
   "home_win_prob": 73.6,
   "spread_home": -9.5,
   "total": 49.5,
-  "market_spread_home": -7.5,
+  "market_spread_home": -7.75,
   "market_total": 50.25,
-  "logged_at": "2026-12-27T10:48:33.917484+00:00"
+  "logged_at": "2026-12-27T17:33:18.979357+00:00"
  },
  "401874428": {
   "id": 401874428,
@@ -1117,7 +1117,7 @@
   "total": 46.5,
   "market_spread_home": -3.5,
   "market_total": 45.25,
-  "logged_at": "2026-12-27T10:48:33.917484+00:00"
+  "logged_at": "2026-12-27T17:33:18.979357+00:00"
  },
  "401874429": {
   "id": 401874429,
@@ -1132,12 +1132,12 @@
   "season_type": "postseason",
   "notes": "ReliaQuest Bowl",
   "pick": "Florida",
-  "home_win_prob": 37.7,
-  "spread_home": 4.5,
+  "home_win_prob": 42.7,
+  "spread_home": 2.5,
   "total": 48.0,
-  "market_spread_home": 3.0,
-  "market_total": 47.25,
-  "logged_at": "2026-12-27T10:48:33.917484+00:00"
+  "market_spread_home": 2.75,
+  "market_total": 46.75,
+  "logged_at": "2026-12-27T17:33:18.979357+00:00"
  },
  "401874396": {
   "id": 401874396,
@@ -1157,7 +1157,7 @@
   "total": 50.0,
   "market_spread_home": -6.5,
   "market_total": 49.0,
-  "logged_at": "2026-12-27T10:48:33.917484+00:00"
+  "logged_at": "2026-12-27T17:33:18.979357+00:00"
  },
  "401874430": {
   "id": 401874430,
@@ -1172,12 +1172,12 @@
   "season_type": "postseason",
   "notes": "Las Vegas Bowl",
   "pick": "Ole Miss",
-  "home_win_prob": 51.0,
-  "spread_home": -0.5,
-  "total": 62.0,
-  "market_spread_home": 1.25,
-  "market_total": 63.5,
-  "logged_at": "2026-12-27T10:48:33.917484+00:00"
+  "home_win_prob": 50.5,
+  "spread_home": 0.0,
+  "total": 63.5,
+  "market_spread_home": 1.5,
+  "market_total": 64.25,
+  "logged_at": "2026-12-27T17:33:18.979357+00:00"
  },
  "401874431": {
   "id": 401874431,
@@ -1197,7 +1197,7 @@
   "total": 44.5,
   "market_spread_home": -3.0,
   "market_total": 42.5,
-  "logged_at": "2026-12-27T10:48:33.917484+00:00"
+  "logged_at": "2026-12-27T17:33:18.979357+00:00"
  },
  "401874432": {
   "id": 401874432,
@@ -1217,7 +1217,7 @@
   "total": 40.0,
   "market_spread_home": 3.0,
   "market_total": 37.5,
-  "logged_at": "2026-12-27T10:48:33.917484+00:00"
+  "logged_at": "2026-12-27T17:33:18.979357+00:00"
  },
  "401874395": {
   "id": 401874395,
@@ -1237,7 +1237,7 @@
   "total": 54.5,
   "market_spread_home": -7.0,
   "market_total": 52.5,
-  "logged_at": "2026-12-27T10:48:33.917484+00:00"
+  "logged_at": "2026-12-27T17:33:18.979357+00:00"
  },
  "401874342": {
   "id": 401874342,
@@ -1257,7 +1257,7 @@
   "total": 51.5,
   "market_spread_home": -17.25,
   "market_total": 49.75,
-  "logged_at": "2026-12-27T10:48:33.917484+00:00"
+  "logged_at": "2026-12-27T17:33:18.979357+00:00"
  },
  "401874299": {
   "id": 401874299,
@@ -1277,7 +1277,7 @@
   "total": 58.5,
   "market_spread_home": 1.25,
   "market_total": 59.25,
-  "logged_at": "2026-12-27T10:48:33.917484+00:00"
+  "logged_at": "2026-12-27T17:33:18.979357+00:00"
  },
  "401874320": {
   "id": 401874320,
@@ -1297,7 +1297,7 @@
   "total": 43.5,
   "market_spread_home": -10.0,
   "market_total": 43.5,
-  "logged_at": "2026-12-27T10:48:33.917484+00:00"
+  "logged_at": "2026-12-27T17:33:18.979357+00:00"
  },
  "401874321": {
   "id": 401874321,
@@ -1317,6 +1317,6 @@
   "total": 51.0,
   "market_spread_home": 3.0,
   "market_total": 50.5,
-  "logged_at": "2026-12-27T10:48:33.917484+00:00"
+  "logged_at": "2026-12-27T17:33:18.979357+00:00"
  }
 }

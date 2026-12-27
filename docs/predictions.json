@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T10:48:33.917484+00:00",
+ "generated_at": "2026-12-27T17:33:18.979357+00:00",
  "season": 2026,
  "games": [
   {
@@ -15,11 +15,11 @@
    "season_type": "postseason",
    "notes": "Freedom Mortgage Military Bowl",
    "pick": "Army",
-   "home_win_prob": 49.7,
-   "spread_home": 0.0,
-   "total": 47.5,
-   "market_spread_home": -1.25,
-   "market_total": 45.5
+   "home_win_prob": 42.6,
+   "spread_home": 3.0,
+   "total": 44.5,
+   "market_spread_home": 2.5,
+   "market_total": 44.5
   },
   {
    "id": 401915453,
@@ -56,7 +56,7 @@
    "home_win_prob": 85.6,
    "spread_home": -16.0,
    "total": 49.0,
-   "market_spread_home": -15.0,
+   "market_spread_home": -14.5,
    "market_total": 46.75
   },
   {
@@ -113,7 +113,7 @@
    "home_win_prob": 73.6,
    "spread_home": -9.5,
    "total": 49.5,
-   "market_spread_home": -7.5,
+   "market_spread_home": -7.75,
    "market_total": 50.25
   },
   {
@@ -167,11 +167,11 @@
    "season_type": "postseason",
    "notes": "ReliaQuest Bowl",
    "pick": "Florida",
-   "home_win_prob": 37.7,
-   "spread_home": 4.5,
+   "home_win_prob": 42.7,
+   "spread_home": 2.5,
    "total": 48.0,
-   "market_spread_home": 3.0,
-   "market_total": 47.25
+   "market_spread_home": 2.75,
+   "market_total": 46.75
   },
   {
    "id": 401874396,
@@ -205,11 +205,11 @@
    "season_type": "postseason",
    "notes": "Las Vegas Bowl",
    "pick": "Ole Miss",
-   "home_win_prob": 51.0,
-   "spread_home": -0.5,
-   "total": 62.0,
-   "market_spread_home": 1.25,
-   "market_total": 63.5
+   "home_win_prob": 50.5,
+   "spread_home": 0.0,
+   "total": 63.5,
+   "market_spread_home": 1.5,
+   "market_total": 64.25
   },
   {
    "id": 401874431,
