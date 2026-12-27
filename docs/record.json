@@ -1,24 +1,39 @@
 {
- "generated_at": "2026-12-27T02:11:14.054848+00:00",
+ "generated_at": "2026-12-27T10:48:33.917484+00:00",
  "season": 2026,
  "summary": {
-  "games": 48,
+  "games": 49,
   "straight_up": {
-   "wins": 35,
+   "wins": 36,
    "losses": 11
   },
   "vs_spread": {
    "wins": 16,
-   "losses": 29
+   "losses": 30
   },
   "over_under": {
    "wins": 24,
-   "losses": 24
+   "losses": 25
   },
-  "margin_mae_model": 11.46875,
-  "margin_mae_market": 11.03125
+  "margin_mae_model": 11.63265306122449,
+  "margin_mae_market": 11.173469387755102
  },
  "recent": [
+  {
+   "id": 401874422,
+   "date": "2026-12-27T00:30:00+00:00",
+   "home": "UCF",
+   "away": "Minnesota",
+   "home_pts": 24,
+   "away_pts": 3,
+   "pred_margin": 1.5,
+   "pred_total": 46.0,
+   "market_spread_home": -3.0,
+   "market_total": 41.5,
+   "su": true,
+   "ats": false,
+   "ou": false
+  },
   {
    "id": 401874419,
    "date": "2026-12-26T20:30:00+00:00",
@@ -603,21 +618,6 @@
    "su": true,
    "ats": false,
    "ou": false
-  },
-  {
-   "id": 401858314,
-   "date": "2026-11-28T17:00:00+00:00",
-   "home": "Syracuse",
-   "away": "Notre Dame",
-   "home_pts": 17,
-   "away_pts": 52,
-   "pred_margin": -21.0,
-   "pred_total": 55.0,
-   "market_spread_home": 25.5,
-   "market_total": 53.5,
-   "su": true,
-   "ats": false,
-   "ou": true
   }
  ]
 }
