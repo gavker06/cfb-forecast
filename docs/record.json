@@ -1,24 +1,54 @@
 {
- "generated_at": "2026-12-28T21:44:38.025414+00:00",
+ "generated_at": "2026-12-29T19:17:23.743091+00:00",
  "season": 2026,
  "summary": {
-  "games": 49,
+  "games": 51,
   "straight_up": {
-   "wins": 36,
+   "wins": 38,
    "losses": 11
   },
   "vs_spread": {
-   "wins": 16,
-   "losses": 30
+   "wins": 17,
+   "losses": 31
   },
   "over_under": {
    "wins": 24,
-   "losses": 25
+   "losses": 26
   },
-  "margin_mae_model": 11.63265306122449,
-  "margin_mae_market": 11.173469387755102
+  "margin_mae_model": 11.490196078431373,
+  "margin_mae_market": 11.049019607843137
  },
  "recent": [
+  {
+   "id": 401915453,
+   "date": "2026-12-28T22:00:00+00:00",
+   "home": "Arizona",
+   "away": "Duke",
+   "home_pts": 24,
+   "away_pts": 14,
+   "pred_margin": 13.0,
+   "pred_total": 51.0,
+   "market_spread_home": -12.5,
+   "market_total": 50.5,
+   "su": true,
+   "ats": false,
+   "ou": false
+  },
+  {
+   "id": 401874423,
+   "date": "2026-12-28T19:00:00+00:00",
+   "home": "Virginia Tech",
+   "away": "Army",
+   "home_pts": 18,
+   "away_pts": 34,
+   "pred_margin": -3.0,
+   "pred_total": 44.5,
+   "market_spread_home": 2.5,
+   "market_total": 44.5,
+   "su": true,
+   "ats": true,
+   "ou": null
+  },
   {
    "id": 401874422,
    "date": "2026-12-27T00:30:00+00:00",
@@ -587,36 +617,6 @@
    "market_total": 53.25,
    "su": false,
    "ats": true,
-   "ou": false
-  },
-  {
-   "id": 401858311,
-   "date": "2026-11-28T17:00:00+00:00",
-   "home": "Miami",
-   "away": "Boston College",
-   "home_pts": 45,
-   "away_pts": 11,
-   "pred_margin": 22.5,
-   "pred_total": 54.0,
-   "market_spread_home": -24.75,
-   "market_total": 53.75,
-   "su": true,
-   "ats": false,
-   "ou": true
-  },
-  {
-   "id": 401858313,
-   "date": "2026-11-28T17:00:00+00:00",
-   "home": "North Carolina",
-   "away": "NC State",
-   "home_pts": 35,
-   "away_pts": 6,
-   "pred_margin": 5.0,
-   "pred_total": 54.0,
-   "market_spread_home": -5.5,
-   "market_total": 53.5,
-   "su": true,
-   "ats": false,
    "ou": false
   }
  ]

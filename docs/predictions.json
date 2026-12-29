@@ -1,45 +1,7 @@
 {
- "generated_at": "2026-12-28T21:44:38.025414+00:00",
+ "generated_at": "2026-12-29T19:17:23.743091+00:00",
  "season": 2026,
  "games": [
-  {
-   "id": 401874423,
-   "season": 2026,
-   "week": 1,
-   "date": "2026-12-28T19:00:00+00:00",
-   "home": "Virginia Tech",
-   "away": "Army",
-   "home_conf": "ACC",
-   "away_conf": "American Athletic",
-   "neutral": true,
-   "season_type": "postseason",
-   "notes": "Freedom Mortgage Military Bowl",
-   "pick": "Army",
-   "home_win_prob": 29.9,
-   "spread_home": 8.0,
-   "total": 41.5,
-   "market_spread_home": 6.0,
-   "market_total": 38.75
-  },
-  {
-   "id": 401915453,
-   "season": 2026,
-   "week": 1,
-   "date": "2026-12-28T22:00:00+00:00",
-   "home": "Arizona",
-   "away": "Duke",
-   "home_conf": "Big 12",
-   "away_conf": "ACC",
-   "neutral": true,
-   "season_type": "postseason",
-   "notes": "The Onion Holiday Bowl",
-   "pick": "Arizona",
-   "home_win_prob": 80.4,
-   "spread_home": -13.0,
-   "total": 51.0,
-   "market_spread_home": -12.5,
-   "market_total": 50.5
-  },
   {
    "id": 401874424,
    "season": 2026,
@@ -53,11 +15,11 @@
    "season_type": "postseason",
    "notes": "JLab Birmingham Bowl",
    "pick": "South Carolina",
-   "home_win_prob": 82.7,
-   "spread_home": -14.0,
+   "home_win_prob": 86.1,
+   "spread_home": -16.0,
    "total": 49.0,
-   "market_spread_home": -14.0,
-   "market_total": 46.75
+   "market_spread_home": -15.0,
+   "market_total": 48.5
   },
   {
    "id": 401874425,
@@ -72,11 +34,11 @@
    "season_type": "postseason",
    "notes": "Pop-Tarts Bowl",
    "pick": "Clemson",
-   "home_win_prob": 58.6,
-   "spread_home": -3.5,
-   "total": 49.5,
-   "market_spread_home": -3.0,
-   "market_total": 50.75
+   "home_win_prob": 62.7,
+   "spread_home": -5.0,
+   "total": 48.5,
+   "market_spread_home": -4.75,
+   "market_total": 49.75
   },
   {
    "id": 401874426,
@@ -91,10 +53,10 @@
    "season_type": "postseason",
    "notes": "Valero Alamo Bowl",
    "pick": "Oregon",
-   "home_win_prob": 62.4,
-   "spread_home": -4.5,
-   "total": 60.5,
-   "market_spread_home": -3.5,
+   "home_win_prob": 63.9,
+   "spread_home": -5.5,
+   "total": 60.0,
+   "market_spread_home": -4.5,
    "market_total": 60.25
   },
   {
@@ -110,10 +72,10 @@
    "season_type": "postseason",
    "notes": "TaxSlayer Gator Bowl",
    "pick": "Auburn",
-   "home_win_prob": 76.1,
-   "spread_home": -10.5,
-   "total": 50.0,
-   "market_spread_home": -10.75,
+   "home_win_prob": 81.9,
+   "spread_home": -13.5,
+   "total": 49.5,
+   "market_spread_home": -14.0,
    "market_total": 49.5
   },
   {
@@ -129,10 +91,10 @@
    "season_type": "postseason",
    "notes": "Liberty Mutual Music City Bowl",
    "pick": "Kentucky",
-   "home_win_prob": 59.4,
+   "home_win_prob": 59.0,
    "spread_home": -3.5,
    "total": 43.5,
-   "market_spread_home": -4.5,
+   "market_spread_home": -4.0,
    "market_total": 44.5
   },
   {
@@ -148,11 +110,11 @@
    "season_type": "postseason",
    "notes": "College Football Playoff Quarterfinal at the Vrbo Fiesta Bowl",
    "pick": "Utah",
-   "home_win_prob": 54.2,
-   "spread_home": -1.5,
-   "total": 58.5,
-   "market_spread_home": 1.25,
-   "market_total": 59.5
+   "home_win_prob": 56.2,
+   "spread_home": -2.5,
+   "total": 60.5,
+   "market_spread_home": -0.25,
+   "market_total": 61.5
   },
   {
    "id": 401874429,
@@ -167,8 +129,8 @@
    "season_type": "postseason",
    "notes": "ReliaQuest Bowl",
    "pick": "Florida",
-   "home_win_prob": 43.0,
-   "spread_home": 2.5,
+   "home_win_prob": 42.1,
+   "spread_home": 3.0,
    "total": 48.0,
    "market_spread_home": 2.5,
    "market_total": 47.25
@@ -186,11 +148,11 @@
    "season_type": "postseason",
    "notes": "Old El Paso Sun Bowl",
    "pick": "UCLA",
-   "home_win_prob": 71.4,
-   "spread_home": -8.5,
+   "home_win_prob": 70.0,
+   "spread_home": -8.0,
    "total": 48.5,
    "market_spread_home": -7.5,
-   "market_total": 48.5
+   "market_total": 48.75
   },
   {
    "id": 401874430,
@@ -205,11 +167,11 @@
    "season_type": "postseason",
    "notes": "Las Vegas Bowl",
    "pick": "Ole Miss",
-   "home_win_prob": 50.6,
-   "spread_home": 0.0,
-   "total": 68.0,
-   "market_spread_home": 0.25,
-   "market_total": 66.5
+   "home_win_prob": 62.5,
+   "spread_home": -5.0,
+   "total": 67.5,
+   "market_spread_home": -3.25,
+   "market_total": 66.75
   },
   {
    "id": 401874431,
@@ -243,9 +205,9 @@
    "season_type": "postseason",
    "notes": "College Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic",
    "pick": "Notre Dame",
-   "home_win_prob": 76.3,
+   "home_win_prob": 76.0,
    "spread_home": -10.5,
-   "total": 43.5,
+   "total": 43.0,
    "market_spread_home": -10.0,
    "market_total": 43.5
   },
@@ -262,10 +224,10 @@
    "season_type": "postseason",
    "notes": "College Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl",
    "pick": "Georgia",
-   "home_win_prob": 87.2,
-   "spread_home": -17.0,
+   "home_win_prob": 86.7,
+   "spread_home": -16.5,
    "total": 51.5,
-   "market_spread_home": -17.25,
+   "market_spread_home": -17.5,
    "market_total": 49.75
   },
   {
@@ -281,11 +243,11 @@
    "season_type": "postseason",
    "notes": "College Football Playoff Quarterfinal at the Rose Bowl Game Pres. by Prudential",
    "pick": "Texas",
-   "home_win_prob": 47.0,
-   "spread_home": 1.0,
-   "total": 48.5,
-   "market_spread_home": 3.0,
-   "market_total": 46.5
+   "home_win_prob": 46.4,
+   "spread_home": 1.5,
+   "total": 44.5,
+   "market_spread_home": 3.5,
+   "market_total": 43.75
   },
   {
    "id": 401874432,
@@ -300,10 +262,10 @@
    "season_type": "postseason",
    "notes": "Ethos Citrus Bowl",
    "pick": "Oklahoma",
-   "home_win_prob": 38.3,
-   "spread_home": 4.5,
-   "total": 40.0,
-   "market_spread_home": 3.0,
+   "home_win_prob": 43.6,
+   "spread_home": 2.5,
+   "total": 40.5,
+   "market_spread_home": 2.5,
    "market_total": 37.5
   },
   {
@@ -319,10 +281,10 @@
    "season_type": "postseason",
    "notes": "AutoZone Liberty Bowl",
    "pick": "LSU",
-   "home_win_prob": 69.2,
+   "home_win_prob": 68.9,
    "spread_home": -7.5,
    "total": 54.5,
-   "market_spread_home": -7.0,
+   "market_spread_home": -6.75,
    "market_total": 52.5
   }
  ]
