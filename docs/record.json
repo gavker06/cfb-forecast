@@ -1,24 +1,54 @@
 {
- "generated_at": "2026-12-30T23:16:14.695798+00:00",
+ "generated_at": "2026-12-31T19:08:43.538800+00:00",
  "season": 2026,
  "summary": {
-  "games": 55,
+  "games": 57,
   "straight_up": {
-   "wins": 41,
-   "losses": 12
+   "wins": 42,
+   "losses": 13
   },
   "vs_spread": {
-   "wins": 18,
+   "wins": 20,
    "losses": 33
   },
   "over_under": {
-   "wins": 26,
-   "losses": 27
+   "wins": 27,
+   "losses": 28
   },
-  "margin_mae_model": 12.127272727272727,
-  "margin_mae_market": 11.722727272727273
+  "margin_mae_model": 12.149122807017545,
+  "margin_mae_market": 11.780701754385966
  },
  "recent": [
+  {
+   "id": 401874299,
+   "date": "2026-12-31T00:30:00+00:00",
+   "home": "Utah",
+   "away": "Miami",
+   "home_pts": 35,
+   "away_pts": 18,
+   "pred_margin": 2.0,
+   "pred_total": 59.5,
+   "market_spread_home": -1.25,
+   "market_total": 60.5,
+   "su": true,
+   "ats": true,
+   "ou": true
+  },
+  {
+   "id": 401874428,
+   "date": "2026-12-30T20:00:00+00:00",
+   "home": "Kentucky",
+   "away": "Penn State",
+   "home_pts": 20,
+   "away_pts": 27,
+   "pred_margin": 3.5,
+   "pred_total": 43.5,
+   "market_spread_home": -4.0,
+   "market_total": 44.5,
+   "su": false,
+   "ats": true,
+   "ou": false
+  },
   {
    "id": 401874427,
    "date": "2026-12-30T16:30:00+00:00",
@@ -588,36 +618,6 @@
    "su": false,
    "ats": true,
    "ou": false
-  },
-  {
-   "id": 401858317,
-   "date": "2026-11-28T20:00:00+00:00",
-   "home": "Virginia Tech",
-   "away": "Virginia",
-   "home_pts": 13,
-   "away_pts": 37,
-   "pred_margin": -0.0,
-   "pred_total": 51.0,
-   "market_spread_home": -1.5,
-   "market_total": 50.5,
-   "su": null,
-   "ats": true,
-   "ou": false
-  },
-  {
-   "id": 401856875,
-   "date": "2026-11-28T19:00:00+00:00",
-   "home": "Colorado",
-   "away": "UCF",
-   "home_pts": 47,
-   "away_pts": 28,
-   "pred_margin": -0.5,
-   "pred_total": 49.5,
-   "market_spread_home": -2.5,
-   "market_total": 48.25,
-   "su": false,
-   "ats": false,
-   "ou": true
   }
  ]
 }
