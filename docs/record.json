@@ -1,24 +1,84 @@
 {
- "generated_at": "2026-12-31T19:08:43.538800+00:00",
+ "generated_at": "2027-01-01T19:08:48.551131+00:00",
  "season": 2026,
  "summary": {
-  "games": 57,
+  "games": 61,
   "straight_up": {
-   "wins": 42,
-   "losses": 13
+   "wins": 45,
+   "losses": 14
   },
   "vs_spread": {
-   "wins": 20,
+   "wins": 23,
    "losses": 33
   },
   "over_under": {
-   "wins": 27,
-   "losses": 28
+   "wins": 29,
+   "losses": 30
   },
-  "margin_mae_model": 12.149122807017545,
-  "margin_mae_market": 11.780701754385966
+  "margin_mae_model": 11.80327868852459,
+  "margin_mae_market": 11.528688524590164
  },
  "recent": [
+  {
+   "id": 401874431,
+   "date": "2027-01-01T00:30:00+00:00",
+   "home": "Missouri",
+   "away": "Baylor",
+   "home_pts": 31,
+   "away_pts": 28,
+   "pred_margin": 3.5,
+   "pred_total": 47.0,
+   "market_spread_home": -3.5,
+   "market_total": 44.75,
+   "su": true,
+   "ats": null,
+   "ou": true
+  },
+  {
+   "id": 401874430,
+   "date": "2026-12-31T20:45:00+00:00",
+   "home": "Ole Miss",
+   "away": "USC",
+   "home_pts": 35,
+   "away_pts": 24,
+   "pred_margin": 11.0,
+   "pred_total": 70.0,
+   "market_spread_home": -7.75,
+   "market_total": 70.5,
+   "su": true,
+   "ats": true,
+   "ou": true
+  },
+  {
+   "id": 401874396,
+   "date": "2026-12-31T19:00:00+00:00",
+   "home": "UCLA",
+   "away": "SMU",
+   "home_pts": 30,
+   "away_pts": 0,
+   "pred_margin": 8.5,
+   "pred_total": 50.0,
+   "market_spread_home": -8.25,
+   "market_total": 49.25,
+   "su": true,
+   "ats": true,
+   "ou": false
+  },
+  {
+   "id": 401874429,
+   "date": "2026-12-31T17:00:00+00:00",
+   "home": "Nebraska",
+   "away": "Florida",
+   "home_pts": 22,
+   "away_pts": 18,
+   "pred_margin": -1.5,
+   "pred_total": 48.0,
+   "market_spread_home": 2.25,
+   "market_total": 47.25,
+   "su": false,
+   "ats": true,
+   "ou": false
+  },
   {
    "id": 401874299,
    "date": "2026-12-31T00:30:00+00:00",
@@ -556,66 +616,6 @@
    "market_spread_home": -14.5,
    "market_total": 55.5,
    "su": true,
-   "ats": true,
-   "ou": false
-  },
-  {
-   "id": 401858316,
-   "date": "2026-11-28T20:30:00+00:00",
-   "home": "Stanford",
-   "away": "SMU",
-   "home_pts": 35,
-   "away_pts": 34,
-   "pred_margin": -9.5,
-   "pred_total": 60.0,
-   "market_spread_home": 7.25,
-   "market_total": 60.25,
-   "su": false,
-   "ats": false,
-   "ou": false
-  },
-  {
-   "id": 401858539,
-   "date": "2026-11-28T20:30:00+00:00",
-   "home": "Maryland",
-   "away": "Penn State",
-   "home_pts": 26,
-   "away_pts": 27,
-   "pred_margin": -12.0,
-   "pred_total": 49.0,
-   "market_spread_home": 9.25,
-   "market_total": 47.5,
-   "su": true,
-   "ats": false,
-   "ou": true
-  },
-  {
-   "id": 401858543,
-   "date": "2026-11-28T20:30:00+00:00",
-   "home": "UCLA",
-   "away": "USC",
-   "home_pts": 10,
-   "away_pts": 45,
-   "pred_margin": -3.5,
-   "pred_total": 46.0,
-   "market_spread_home": 4.5,
-   "market_total": 45.5,
-   "su": true,
-   "ats": false,
-   "ou": true
-  },
-  {
-   "id": 401856764,
-   "date": "2026-11-28T20:00:00+00:00",
-   "home": "Clemson",
-   "away": "South Carolina",
-   "home_pts": 21,
-   "away_pts": 17,
-   "pred_margin": -5.5,
-   "pred_total": 45.0,
-   "market_spread_home": 7.0,
-   "market_total": 42.5,
-   "su": false,
    "ats": true,
    "ou": false
   }
