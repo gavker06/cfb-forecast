@@ -1234,10 +1234,10 @@
   "pick": "LSU",
   "home_win_prob": 69.4,
   "spread_home": -7.5,
-  "total": 55.0,
-  "market_spread_home": -7.0,
-  "market_total": 52.75,
-  "logged_at": "2027-01-01T19:08:48.551131+00:00"
+  "total": 55.5,
+  "market_spread_home": -6.5,
+  "market_total": 53.75,
+  "logged_at": "2027-01-02T17:36:58.078959+00:00"
  },
  "401874342": {
   "id": 401874342,
@@ -1303,7 +1303,7 @@
   "id": 401874321,
   "season": 2026,
   "week": 1,
-  "date": "2027-01-02T01:00:00+00:00",
+  "date": "2027-01-02T21:00:00+00:00",
   "home": "Wake Forest",
   "away": "Texas",
   "home_conf": "ACC",
@@ -1312,11 +1312,31 @@
   "season_type": "postseason",
   "notes": "College Football Playoff Quarterfinal at the Rose Bowl Game Pres. by Prudential",
   "pick": "Texas",
-  "home_win_prob": 45.3,
-  "spread_home": 2.0,
-  "total": 49.5,
+  "home_win_prob": 42.5,
+  "spread_home": 3.0,
+  "total": 51.0,
   "market_spread_home": 3.25,
-  "market_total": 48.0,
-  "logged_at": "2027-01-01T19:08:48.551131+00:00"
+  "market_total": 49.5,
+  "logged_at": "2027-01-02T17:36:58.078959+00:00"
+ },
+ "401874301": {
+  "id": 401874301,
+  "season": 2026,
+  "week": 1,
+  "date": "2027-01-16T00:30:00+00:00",
+  "home": "Utah",
+  "away": "Notre Dame",
+  "home_conf": "Big 12",
+  "away_conf": "FBS Independents",
+  "neutral": true,
+  "season_type": "postseason",
+  "notes": "College Football Playoff Semifinal at the Allstate Sugar Bowl",
+  "pick": "Notre Dame",
+  "home_win_prob": 39.5,
+  "spread_home": 4.0,
+  "total": 55.0,
+  "market_spread_home": 5.25,
+  "market_total": 56.5,
+  "logged_at": "2027-01-02T17:36:58.078959+00:00"
  }
 }
